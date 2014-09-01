@@ -1,4 +1,4 @@
-# Testbetrieb des Münchener freifunk-Netzwerks1. 
+# Testbetrieb des Münchener freifunk-Netzwerks 
 
 Anleitung für Leute die am Testbetrieb teilnehmen wollen.
 
