@@ -2,7 +2,7 @@
 
 Anleitung für Leute die am Testbetrieb teilnehmen wollen.
 
-Image von ftp://www.dreessen.de/testversion_20140729/ (direkt mit login-daten: http://bit.ly/1CetH3q ) herunterladen. 
+Image von http://bit.ly/1CetH3q (oder mit login-daten unten: ftp://www.dreessen.de/testversion_20140729/  ) herunterladen. 
 
 login: freifunk Passwort: ffmuenchen
 
