@@ -14,4 +14,4 @@ und ggf. noch ein bisschen dort umsehen
 - Nach Klick auf den "Fertig" Button wird der Fastd VPN Key angezeigt. Diesen per Mail Frnk@bk.ru oder mail@dreessen.de per Mail schicken, oder selbst im Git-Schlüsselserver eintragen.
 - Router startet neu und ist nun nur noch per IPv6 unter http://[fdef:ffc0:4fff::1]/ erreichbar. Neben neben den eigenen IPs zeigt diese einfache Statusseite auch die die Knoten in direkter Empfangreichweite.
 
-Bei Fragen und Problemen einfach via IRC oder Mailing-Liste!
+Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) oder Mailing-Liste!
