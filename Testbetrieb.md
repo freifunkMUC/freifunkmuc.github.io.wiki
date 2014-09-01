@@ -2,10 +2,8 @@
 
 Anleitung für Leute die am Testbetrieb teilnehmen wollen.
 
-Image von http://bit.ly/1CetH3q (oder mit login-daten unten: ftp://www.dreessen.de/testversion_20140729/  ) herunterladen. 
-
-login: freifunk Passwort: ffmuenchen
-
+- Image von http://bit.ly/1CetH3q (oder mit login-daten unten: ftp://www.dreessen.de/testversion_20140729/  ) herunterladen. 
+   - login: freifunk Passwort: ffmuenchen
 - Router an gelber Netzwerkbuchse mit Rechner verbinden und Image über Firmware-Update Funktion einspielen (bei neuen Router mit Original-FW factory; bei Routern mit schon laufender OpenWRT-Version sysupgrade). 
 **Unbedingt auf die richtige Hardware-Version achten!!!**
 - Rooter bootet neu und startet neu im Gluon Konfigurationsmodus
