@@ -21,3 +21,7 @@ Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im
 * [[Schlüsselmanagement]]
 * [[Dienste]]
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
+
+## Münchener Freifunk Treffen
+* [[27.08.2014]]
+* [[24.09.2014]]
