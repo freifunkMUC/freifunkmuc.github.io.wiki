@@ -27,10 +27,26 @@ So wie für die Verbindung zum fastd-Server ein Schlüssel-Paar benötigt wird, 
 
 Um einen Knoten ins Münchener freifunk-Netz zu integrieren sind also zusätzlich zur Münchener-Gluon-Software noch folgende Schritte notwendig:
 1. Es muss eine Datei mit dem Inhalt des Schlüssels erzeugt werden:
-# <Name des Routers> 
+# Name des Routers <Deine Mail-Adresse>
 key "<öffentlicher Schlüssel des Routers>";
 
 Das sieht dann ungefähr so aus:
-# Xaver_Mustermann_#1 
+# Xaver_Mustermann_#1 <xaver@gmx.de>
 key "9cc9f411b70473948de123456b4ec4994ca85ec8844a0d485f7b243c3a30087c";
 
+2. Anschließend muss die erzeugte Datei ins GIT-Repro hochgeladen werden.
+Hier sind die Daten für das Schlüssel-Repro:
+Server: 46.149.18.17
+Repositorium: ~/fastd-keys.git
+User: git
+Password: xohk9ahrahkeesae4ZaeT7ingeechien
+
+Bevor man eincheckt sollte man erstmal auschecken: git clone git@46.149.18.17:~/fastd-keys.git Bei der resultierenden Passwortabfrage ist o.g. Passwort anzugeben. Man findet dann das Verzeichnis fastd-keys vor, in das man sodann wechselt. Die Datei wird dann mit den folgenden Befehlen gepushed:
+
+git add $filename
+git commit 
+git push
+
+Der Server wird alle 5 Minuten neu gestartet. Ihr solltet euch also spätestens nach dieser Zeit zum Server automatisch verbinden können.
+
+Solltet ihr keine Möglichkeit haben die Datei per GIT hochzuladen, dann schreibt einfach eine Mail mit Schlüssel, Routername und Kontakt-Mail-Adresse an einen der fastd-Server-Betreiber. Wir pflegen den Schlüssel dann manuell ein.
