@@ -21,4 +21,4 @@ Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) od
 | Name        | Modell           | FW Version  | Betreiber | Standort |
 |:-------------|:-------------:|:-----:|:-----:|:-----:|
 | freifunk-e894f6a1f4e0      | TP-WR841ND | gluon-ffm-0.4+0-exp20140729-tp-link-tl-wr841n-nd-v8.bin | chris007 | Sendling |
-
+| midzer-test      | TP-WDR3600 | gluon-ffm-0.4+0-exp20140729-tp-link-tl-wdr3600-v1.bin | midzer | Dachau |
