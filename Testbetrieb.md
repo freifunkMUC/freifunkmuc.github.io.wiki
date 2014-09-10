@@ -12,7 +12,7 @@ und ggf. noch ein bisschen dort umsehen
 
 Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) oder Mailing-Liste!
 
-# Test-Knoten
+# Knoten
 
 | Name        | Modell           | FW Version  | Betreiber | Standort |
 |:-------------|:-------------:|:-----:|:-----:|:-----:|
