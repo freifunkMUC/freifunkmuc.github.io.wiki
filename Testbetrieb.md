@@ -12,4 +12,6 @@ und ggf. noch ein bisschen dort umsehen
 
 Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) oder Mailing-Liste!
 
-[Übersicht](http://37.120.168.150/ffmap-d3/graph.html) aller aktiven Knoten
+Übersicht aller aktiven Knoten
+* als [Graph](http://37.120.168.150/ffmap-d3/graph.html) 
+* als [Liste](http://37.120.168.150/ffmap-d3/list.html)
