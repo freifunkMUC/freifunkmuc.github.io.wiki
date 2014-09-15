@@ -27,13 +27,6 @@ Auf meinem Ubuntu 12.04 LTS fehlten die ncurses-dev libs. Sollte es zu Fehlern b
     # Muenchner Freifunk Config
     git clone https://github.com/freifunkMUC/site-ffm.git site
 
-Achtung! Die Site-Conf im git repo scheint im Moment nicht zu kompilieren. Ich habe sie soweit angepasst, dass die Kompilierung funktioniert (Patch am Ende der Seite). Sobald der Patch von anderen gecheckt wurde kann er ins git-repo gepullt werden. Bis dahin muss er manuell angewandt werden.
-Den Patch in einer Datei site_conf.patch speichern und applyen:
-
-    cd site
-    # hier den patch vom Ende dieser wiki page einfügen
-    vim site_conf.patch
-    git apply site_conf.patch
 
 Dann die Images bauen. Der erste run dauert lange, da alle Tools noch gebaut werden müssen. (ca. 1-2 Std.).
 make sollte man im Multi-Threaded Modus ausführen mit -j5 oder -j6 (Quad-Core CPU). -j [JOBANZAHL] gibt die Zahl der parallel laufenden Jobs an.
@@ -45,7 +38,7 @@ Dann kann man sich aus dem gluon/images/factory-Verzeichnis das frisch kompilier
 
 TP-Link TL-WRT841ND v9.0
 
-Der Router rebootet und unter http://192.168.1.1 ist das Webinterface verfügbar. Die Konfig ist selbsterklärend u. geht mit dem Wizard schnell von der Hand.
+Der Router rebootet und unter http://192.168.1.1 ist das Webinterface verfügbar. Die Konfig ist selbsterklärend u. geht mit dem Wizard schnell von der Hand. Man sollte darauf achten, dass unter dem Tap "Expert" als erstes ein root-Passwort gesetzt wird, da zu einem späteren Zeitpunkt sonst nicht auf den Router zugegriffen werden kann.
 Um den Freifunk-Knoten nicht nur über WLAN mit anderen Freifunk-Knoten zu verbinden, sondern das Freifunk-Netz über VPN zu erweitern (kein anderer Freifunk-Hotspot in der Nähe) muss noch der Fastd-Key im Münchner VPN-Server-Repo eingetragen werden.
 Der Key wird am Ende der Einrichtung angezeigt.
 Die Zugangsdaten zu unserem Test-Git-Repo sind:
@@ -72,6 +65,8 @@ Password: xohk9ahrahkeesae4ZaeT7ingeechien
 So geschafft nun ist der Knoten fertig konfiguriert.
 
 
+
+(!!!veraltet - nicht mehr notwendig, da die site.conf inzwischen gefixt wurde!!!)
 ## site.conf Patch
 
     From 3697b1b4ceba1bd52a9b62dc76c57723d1b7a404 Mon Sep 17 00:00:00 2001
