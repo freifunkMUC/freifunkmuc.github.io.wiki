@@ -43,6 +43,12 @@ Um das noch inaktive batman-adv Kernelmodul zu laden geben wir folgendes ein:
 
     modprobe batman-adv
 
+Die auf den verschiedenen Gateways verwendeten Modulversionen sollten kompatibel sein. Zur Zeit - 24.09.2014 - benutzen wir ein Setup welches mittels dem Befehl
+
+    batctl -v
+
+die Version "batctl debian-2013.4.0-2 [batman-adv: 2013.4.0]" auswirft.
+
 Damit es Zukunft automatisch während des Boot-Vorgangs geladen wird fügen wir noch die folgende Zeile der Datei /etc/modules hinzu:
 
     batman-adv
