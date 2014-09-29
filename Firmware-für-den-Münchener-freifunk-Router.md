@@ -20,7 +20,7 @@ Achtung, nicht nur die jeweilige **Modell-Nummer**, sondern auch die **Versions-
 ![Versions-Nummer](https://github.com/spoonicorn/freifunkmuc.github.io/blob/wiki-images/assets/versionsnummer.jpg)
 
 Das Image um diesen frisch gekauften Router zu flashen wäre also:
-
+[ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/gluon-ffm-0.6~exp20140907-tp-link-tl-wr841n-nd-v9.bin](ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/gluon-ffm-0.6~exp20140907-tp-link-tl-wr841n-nd-v9.bin)
 
 
 ## Selbstbau
