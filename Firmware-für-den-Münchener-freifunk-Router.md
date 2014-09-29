@@ -15,7 +15,9 @@ FTP-Root: ftp://www.dreessen.de/
 Die aktuellen Images um einen Kauf-Router in einen Gluon-freifunk-Router zu verwandeln findet ihr hier:
 ftp://www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/
 
-Achtung, nicht nur die jeweilige Modelnummer, sondern auch die **Revisions-Nummer** ist ausschlaggebend. Diese findet ihr meist auf der Hinterseite des Routers neben der Modellnummer.
+Achtung, nicht nur die jeweilige **Modell-Nummer**, sondern auch die **Versions-Nummer** ist ausschlaggebend. Diese findet ihr meist auf der Hinterseite des Routers neben der Modellnummer.
+
+![Versions-Nummer](https://github.com/spoonicorn/freifunkmuc.github.io/blob/wiki-images/assets/versionsnummer.jpg)
 
 ## Selbstbau
 
