@@ -6,6 +6,19 @@ Im Moment gibt es noch keine finalen fertigen Images der Münchner Freifunk-Firm
 
 ## Gluon
 
+### Binary-Images von Ole
+
+Ole hat auf seinem FTP-Server fertig kompilierte Binary-Images liegen. Für alle die mit dem aktuellen Stand rumspielen wollen, jedoch nicht selbst kompilieren wollen/können. Noch liegt allerdings keine finale Version für die weitere Verbreitung vor.
+
+FTP-Root: ftp://www.dreessen.de/
+
+Die aktuellen Images um einen Kauf-Router in einen Gluon-freifunk-Router zu verwandeln findet ihr hier:
+ftp://www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/
+
+Achtung, nicht nur die jeweilige Modelnummer, sondern auch die **Revisions-Nummer** ist ausschlaggebend. Diese findet ihr meist auf der Hinterseite des Routers neben der Modellnummer.
+
+## Selbstbau
+
 Die Lübecker haben eine recht gute Anleitung zum bauen von Gluon im Netz die ich hier mal für die Münchner abgekürzt und leicht modifiziert habe. Es ist auf jeden Fall empfehlenswert sich auch das Original anzusehen:
 
 Original Howto: http://luebeck.freifunk.net/wiki/gluon
