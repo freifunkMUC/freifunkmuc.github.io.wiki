@@ -23,5 +23,6 @@ Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
 
 ## Münchener Freifunk Treffen
+* [[29.10.2014|ffmuc-treffen-2014-10]]
 * [[24.09.2014|ffmuc-treffen-2014-09]]
 * [[27.08.2014]]
