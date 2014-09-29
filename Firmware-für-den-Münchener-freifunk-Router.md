@@ -2,7 +2,7 @@
 
 ## Status quo
 
-Im Moment gibt es noch keine finalen fertigen Images der Münchner Freifunk-Firmware. Zum einen gibt es den bisherigen Ansatz der über ein selbst konfiguriertes Standard-OpenWRT geht (richtig?), zum anderen werden zur Zeit Build-Kits getestet die angepasste OpenWRT-Images erzeugen (MeshKit, Gluon). Die Build-Kits haben den Vorteil, dass sie Firmwares erzeugen die auch von Laien einfach eingesetzt werden können und gegebenenfalls ein automatisches Update ermöglichen. Sie werden auch bereits von einigen anderen Freifunk-Communities eingesetzt.
+Im Moment gibt es noch keine finalen fertigen Images der Münchner Freifunk-Firmware. Zum einen gibt es den bisherigen Ansatz der über ein selbst konfiguriertes Standard-OpenWRT geht, zum anderen werden zur Zeit Build-Kits getestet die angepasste OpenWRT-Images erzeugen (MeshKit, Gluon). Die Build-Kits haben den Vorteil, dass sie Firmwares erzeugen die auch von Laien einfach eingesetzt werden können und gegebenenfalls ein automatisches Update ermöglichen. Sie werden auch bereits von einigen anderen Freifunk-Communities eingesetzt. Im Folgenden konzentrieren wir uns auf die Firmware **Gluon** welche aktuell der vielversprechendste Ansatz zu sein scheint und bereits von anderen freifunk-Communities erfolgreich eingesetzt wird.
 
 ## Gluon
 
@@ -27,7 +27,7 @@ Hier die offiziellen Docs der Gluon Firmware: http://gluon.readthedocs.org/en/la
 
 Auf meinem Ubuntu 12.04 LTS fehlten die ncurses-dev libs. Sollte es zu Fehlern beim kompilieren kommen gibt das make-command den Hinweis mit V=s auszuführen (z.B.: make -j5 V=s ). Es werden dann "verbose" debug informationen ausgegeben und man kann das Problem eingrenzen (in meinem Fall recht offensichtlich die fehlende Lib).
 
-    sudo apt-get install libncurses5-dev
+    sudo apt-get install libncurses5-dev zlib1g-dev subversion
 
     mkdir freifunk-muenchen
     cd freifunk-muenchen
@@ -46,6 +46,8 @@ make sollte man im Multi-Threaded Modus ausführen mit -j5 oder -j6 (Quad-Core C
 
     make update
     make -j5
+
+_ Jonas: Bei meinem letzten Versuch auf Fedora zu kompilieren gab es Probleme mit dem ar71xx-images. Am Ende habe ich die Fehler mit der '-i' Option von make ignoriert und die anderen images wurden korrekt gebaut. _
 
 Dann kann man sich aus dem gluon/images/factory-Verzeichnis das frisch kompilierte Image für seinen Router holen und per Webgui installieren. Wichtig ist dabei auf das Modell + die Revisionsnummer zu achten. z.B. in meinem Fall ein:
 
@@ -76,60 +78,3 @@ Password: xohk9ahrahkeesae4ZaeT7ingeechien
     git push
 
 So geschafft nun ist der Knoten fertig konfiguriert.
-
-
-
-(!!!veraltet - nicht mehr notwendig, da die site.conf inzwischen gefixt wurde!!!)
-## site.conf Patch
-
-    From 3697b1b4ceba1bd52a9b62dc76c57723d1b7a404 Mon Sep 17 00:00:00 2001
-    From: Jonas <jonas@ekodia.de>
-    Date: Thu, 21 Aug 2014 22:03:27 +0200
-    Subject: [PATCH] fix config so it compiles
-
-    ---
-     site.conf |   22 +++++++++++++++++++++-
-     1 file changed, 21 insertions(+), 1 deletion(-)
-
-    diff --git a/site.conf b/site.conf
-    index 7e85ba2..15d0166 100644
-    --- a/site.conf
-    +++ b/site.conf
-    @@ -131,6 +131,26 @@
- 
-     	},
- 
-    +	autoupdater = {
-    +	  enabled = 0,
-    +	  branch = 'experimental',
-    +	  branches = {
-    +	    stable = {
-    +	      name = 'stable',
-    +	      mirrors = {
-    +		'http://{fdca:ffee:babe:1::fec1}/firmware/stable/sysupgrade/',
-    +		'http://{fdca:ffee:babe:1::fec2}/firmware/stable/sysupgrade/',
-    +	      },
-    +	      probability = 0.08,
-    +	      good_signatures = 2,
-    +	      pubkeys = {
-    +		'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', -- someguy
-    +		'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', -- someother
-    +	      }
-    +	    }
-    +	  }
-    +	},
-    +
-     	--[[	Simple TC settings to limit the bandwidth of the vpn-uplink
-     	mesh_vpn:
-     		sub
-    @@ -142,7 +162,7 @@
-     	simple_tc = {
-     		mesh_vpn = {
-     			ifname = 'mesh-vpn',
-    -			enabled = 0,
-    +			enabled = false,
-     			limit_egress = 200,
-     			limit_ingress = 3000,
-     		},
-    -- 
-    1.7.9.5
