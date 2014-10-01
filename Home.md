@@ -26,3 +26,8 @@ Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im
 * [[29.10.2014|ffmuc-treffen-2014-10]]
 * [[24.09.2014|ffmuc-treffen-2014-09]]
 * [[27.08.2014]]
+
+### Techtreffs
+
+* [[Techtreff-02 30.09.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-02]]
+* [[Techtreff-01 21.09.14|http://pad.freifunk.net/p/muc-techtreff-01]]
