@@ -71,33 +71,4 @@ Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings
 
 http://37.120.168.150/fastd-key-formular/index.php
 
-### Manuell
-
-Die Zugangsdaten zu unserem Test-Git-Repo sind:
-
-User: git
-Password: xohk9ahrahkeesae4ZaeT7ingeechien
-
-
-    git clone git@46.149.18.17:~/fastd-keys.git
-    
-    cd fastd-keys
-    
-    git config user.email "hans@example.com"
-    git config user.name "Hans"
-    
-    #vim <knotenname>@<mac-Adresse>@fastd-key
-    vim Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
-    
-    # Knotenname: Musterstr_123
-    # Ansprechpartner: Max
-    # Kontakt: mail@example.com
-    # Koordinaten: 48.1411 11.51789
-    # MAC: ee:aa:12:34:ff:cc
-    # Token: 7123fhfase (derzeit ungenuzter Random-Wert)
-    key "60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f";
-    git add Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
-    git commit -m "added test key"
-    git push
-
-So geschafft nun ist der Knoten fertig konfiguriert.
+[[Schlüsselmanagement]]
