@@ -38,16 +38,16 @@ Falls das Key-Formular nicht funktioniert kann der Schlüssel auch wie folgend b
 
 1. Es muss eine Datei mit dem Inhalt des Schlüssels erzeugt werden, hier ein Beispiel:
 
-    #vim <knotenname>@<mac-Adresse>@fastd-key
-    vim Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
+    `#vim <knotenname>@<mac-Adresse>@fastd-key`
+    `vim Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f`
     
-    # Knotenname: Musterstr_123
-    # Ansprechpartner: Max
-    # Kontakt: mail@example.com
-    # Koordinaten: 48.1411 11.51789
-    # MAC: ee:aa:12:34:ff:cc
-    # Token: 7123fhfase (derzeit ungenuzter Random-Wert)
-    key "60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f";
+    `# Knotenname: Musterstr_123`
+    `# Ansprechpartner: Max`
+    `# Kontakt: mail@example.com`
+    `# Koordinaten: 48.1411 11.51789`
+    `# MAC: ee:aa:12:34:ff:cc`
+    `# Token: 7123fhfase (derzeit ungenuzter Random-Wert)`
+    `key "60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f";`
 
 2. Anschließend muss die erzeugte Datei ins GIT-Repro hochgeladen werden.
 Hier sind die Daten für das Schlüssel-Repro:
