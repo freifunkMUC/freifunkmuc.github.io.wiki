@@ -52,10 +52,10 @@ Falls das Key-Formular nicht funktioniert kann der Schlüssel auch wie folgend b
 2. Anschließend muss die erzeugte Datei ins GIT-Repro hochgeladen werden.
 Hier sind die Daten für das Schlüssel-Repro:
 
-    Server: 46.149.18.17
-    Repositorium: ~/fastd-keys.git
-    User: git
-    Password: xohk9ahrahkeesae4ZaeT7ingeechien
+        Server: 46.149.18.17
+        Repositorium: ~/fastd-keys.git
+        User: git
+        Password: xohk9ahrahkeesae4ZaeT7ingeechien
 
 Bevor man eincheckt sollte man erstmal auschecken:
 
