@@ -62,6 +62,15 @@ TP-Link TL-WRT841ND v9.0
 Der Router rebootet und unter http://192.168.1.1 ist das Webinterface verfügbar. Die Konfig ist selbsterklärend u. geht mit dem Wizard schnell von der Hand. Man sollte darauf achten, dass unter dem Tap "Expert" als erstes ein root-Passwort gesetzt wird, da zu einem späteren Zeitpunkt sonst nicht auf den Router zugegriffen werden kann.
 Um den Freifunk-Knoten nicht nur über WLAN mit anderen Freifunk-Knoten zu verbinden, sondern das Freifunk-Netz über VPN zu erweitern (kein anderer Freifunk-Hotspot in der Nähe) muss noch der Fastd-Key im Münchner VPN-Server-Repo eingetragen werden.
 Der Key wird am Ende der Einrichtung angezeigt.
+
+## Eintrag über das Key-Formular
+
+Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alphpa-Stadium und falls es Probleme gibt empfielt sich der manuelle Weg.
+
+http://37.120.168.150/fastd-key-formular/index.php
+
+## Manuell
+
 Die Zugangsdaten zu unserem Test-Git-Repo sind:
 
 User: git
@@ -75,11 +84,17 @@ Password: xohk9ahrahkeesae4ZaeT7ingeechien
     git config user.email "hans@example.com"
     git config user.name "Hans"
     
-    vim hans_freifunk-ff872f67bd72e
-    # Dateiinhalt von hans_freifunk-ff872f67bd72e
-    key "cd8d88d8f8f8e8e8e8e8f88f8d88a8f8f8f88d8d8d8d88f8f8f8f8";
+    #vim <knotenname>@<mac-Adresse>@fastd-key
+    vim Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
     
-    git add hans_freifunk-ff872f67bd72e
+    # Knotenname: Musterstr_123
+    # Ansprechpartner: Max
+    # Kontakt: mail@example.com
+    # Koordinaten: 48.1411 11.51789
+    # MAC: ee:aa:12:34:ff:cc
+    # Token: 7123fhfase (derzeit ungenuzter Random-Wert)
+    key "60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f";
+    git add Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
     git commit -m "added test key"
     git push
 
