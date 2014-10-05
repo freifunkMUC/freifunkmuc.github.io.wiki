@@ -53,7 +53,7 @@ make sollte man im Multi-Threaded Modus ausführen mit -j5 oder -j6 (Quad-Core C
     make update
     make -j5
 
-_ Jonas: Bei meinem letzten Versuch auf Fedora zu kompilieren gab es Probleme mit dem ar71xx-images. Am Ende habe ich die Fehler mit der '-i' Option von make ignoriert und die anderen images wurden korrekt gebaut. _
+_Jonas: Bei meinem letzten Versuch auf Fedora zu kompilieren gab es Probleme mit dem ar71xx-images. Am Ende habe ich die Fehler mit der '-i' Option von make ignoriert und die anderen images wurden korrekt gebaut._
 
 Dann kann man sich aus dem gluon/images/factory-Verzeichnis das frisch kompilierte Image für seinen Router holen und per Webgui installieren. Wichtig ist dabei auf das Modell + die Revisionsnummer zu achten. z.B. in meinem Fall ein:
 
@@ -63,13 +63,15 @@ Der Router rebootet und unter http://192.168.1.1 ist das Webinterface verfügbar
 Um den Freifunk-Knoten nicht nur über WLAN mit anderen Freifunk-Knoten zu verbinden, sondern das Freifunk-Netz über VPN zu erweitern (kein anderer Freifunk-Hotspot in der Nähe) muss noch der Fastd-Key im Münchner VPN-Server-Repo eingetragen werden.
 Der Key wird am Ende der Einrichtung angezeigt.
 
-## Eintrag über das Key-Formular
+## Eintrag der Keys auf den Schlüsselservern
+
+### Eintrag über das Key-Formular
 
 Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alphpa-Stadium und falls es Probleme gibt empfielt sich der manuelle Weg.
 
 http://37.120.168.150/fastd-key-formular/index.php
 
-## Manuell
+### Manuell
 
 Die Zugangsdaten zu unserem Test-Git-Repo sind:
 
