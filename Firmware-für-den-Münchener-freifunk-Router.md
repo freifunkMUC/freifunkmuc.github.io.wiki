@@ -71,4 +71,5 @@ Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings
 
 http://37.120.168.150/fastd-key-formular/index.php
 
+### Manueller Weg + Details zu den Schlüsselservern
 [[Schlüsselmanagement]]
