@@ -24,16 +24,30 @@ Sollten zukünftig weitere VPN-Gateways hinzukommen, so wird auch ein Update der
 ## Schlüssel fastd-Server -> Knoten
 So wie für die Verbindung zum fastd-Server ein Schlüssel-Paar benötigt wird, gilt dies auch in der entgegengesetzten Richtung. Hier ist es leider ein wenig komplizierter: Die Knoten (Router) erzeugen während der Erst-Konfiguration ein Schlüsselpaar, legen den geheimen, privaten Schlüssel in der fastd-Config ab und zeigen den öffentlichen Schlüssel in einem Fenster an. So weit, so gut. Nun muss der öffentliche Schlüssel des Routers allerdings noch dem fastd-Server bekanntgegeben werden. Diesen Vorgang nennen wir in München Schlüsselverteilung/-Management. Grundsätzlich erwartet der fastd-Server von jedem Knoten im Schlüsselverzeichnis eine separate Datei mit dem öffentlichen Schlüssel des jeweiligen Knoten. Damit wir die Arbeit der Pflege so gering wie möglich halten, wurde ein GIT-Repository angelegt, indem alle Schlüssel liegen. Diese Repo wird dann regelmäßig auf die einzelnen fastd-Server gepulled und der Server neu gestartet. 
 
-Um einen Knoten ins Münchener freifunk-Netz zu integrieren sind also zusätzlich zur Münchener-Gluon-Software noch folgende Schritte notwendig:
-1. Es muss eine Datei mit dem Inhalt des Schlüssels erzeugt werden:
+Um einen Knoten ins Münchener freifunk-Netz zu integrieren sind also zusätzlich zur Münchener-Gluon-Software noch folgende Schritte notwendig.
 
-    # Name des Routers <Deine Mail-Adresse>
-    key "<öffentlicher Schlüssel des Routers>";
+### Eintrag über das Key-Formular
 
-Das sieht dann ungefähr so aus:
+Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alphpa-Stadium und falls es Probleme gibt empfielt sich der manuelle Weg.
 
-    # Xaver_Mustermann_#1 <xaver@gmx.de>
-    key "9cc9f411b70473948de123456b4ec4994ca85ec8844a0d485f7b243c3a30087c";
+http://37.120.168.150/fastd-key-formular/index.php
+
+### Manuell
+
+Falls das Key-Formular nicht funktioniert kann der Schlüssel auch wie folgend beschrieben manuell hinzugefügt werden.
+
+1. Es muss eine Datei mit dem Inhalt des Schlüssels erzeugt werden, hier ein Beispiel:
+
+    #vim <knotenname>@<mac-Adresse>@fastd-key
+    vim Musterstr_123@ee:aa:12:34:ff:cc@60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f
+    
+    # Knotenname: Musterstr_123
+    # Ansprechpartner: Max
+    # Kontakt: mail@example.com
+    # Koordinaten: 48.1411 11.51789
+    # MAC: ee:aa:12:34:ff:cc
+    # Token: 7123fhfase (derzeit ungenuzter Random-Wert)
+    key "60aac9922fff4cf2dc1affee1feddb77b90c5a48388858ab79b44c9e4964296f";
 
 2. Anschließend muss die erzeugte Datei ins GIT-Repro hochgeladen werden.
 Hier sind die Daten für das Schlüssel-Repro:
@@ -43,7 +57,11 @@ Hier sind die Daten für das Schlüssel-Repro:
     User: git
     Password: xohk9ahrahkeesae4ZaeT7ingeechien
 
-Bevor man eincheckt sollte man erstmal auschecken: git clone git@46.149.18.17:~/fastd-keys.git Bei der resultierenden Passwortabfrage ist o.g. Passwort anzugeben. Man findet dann das Verzeichnis fastd-keys vor, in das man sodann wechselt. Die Datei wird dann mit den folgenden Befehlen gepushed:
+Bevor man eincheckt sollte man erstmal auschecken:
+
+    git clone git@46.149.18.17:~/fastd-keys.git
+ 
+Bei der resultierenden Passwortabfrage ist o.g. Passwort anzugeben. Man findet dann das Verzeichnis fastd-keys vor, in das man sodann wechselt. Die Datei wird dann mit den folgenden Befehlen gepushed:
 
     git add $filename
     git commit 
