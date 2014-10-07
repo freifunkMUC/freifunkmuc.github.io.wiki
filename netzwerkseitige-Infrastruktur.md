@@ -5,7 +5,6 @@
 ## Gateways und Server im Münchener freifunk-Netz
 ### VPN GW01
 **Betreiber: **Ole
-
 **Kontakt: **amperpirat@gmx.de
 
 **Servertyp: **VPS
