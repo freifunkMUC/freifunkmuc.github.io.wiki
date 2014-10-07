@@ -5,7 +5,9 @@
 ## Gateways und Server im Münchener freifunk-Netz
 ### VPN GW01
 **Betreiber: **Ole
+
 **Kontakt: **amperpirat@gmx.de
+
 **Servertyp: **VPS
 **Hoster:**netcup
 **Server-IPs: **37.120.168.150 2a03:4000:6:501b::/64
