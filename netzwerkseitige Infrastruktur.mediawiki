@@ -1,0 +1,77 @@
+netzwerkseitige Infrastruktur
+# Gateways und Server im Münchener freifunk-Netz
+## VPN GW01
+##*Betreiber: Ole
+##*Kontakt: amperpirat@gmx.de
+##*Servertyp: VPS
+##*Hoster:netcup
+##*Server-IPs: ipv4: 37.120.168.150 ipv6: 2a03:4000:6:501b::/64
+##*Standort: Nürnberg
+##*Bandbreite: 
+##*RAM: 512M
+##*Festplatte: 40G
+##*Traffik-Limit: flat
+##*fastd-Version: v14
+##*öffentlicher fastd-Schlüssel: 0ac59c349980993c99e74e1c5242c39cdd7282fbab0b9575b35762993df510f3
+##*fastd-Port: 10000
+##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
+##*Internetanbindung: VPN (mullvad - Schweden), ipv4 
+##*Dienste: dhcp, http, FW-update-mirror, ffmap-d3
+##*Status: online
+
+## VPN GW02
+##*Betreiber: Frnk
+##*Kontakt: frnk@bk.ru
+##*Servertyp: 
+##*Hoster: greencloud
+##*Server-IPs: ipv4: 46.149.17.144 ipv6: 
+##*Standort: Island
+##*Bandbreite: 
+##*RAM: 
+##*Festplatte: 
+##*Traffik-Limit: 1T
+##*fastd-Version: v14
+##*öffentlicher fastd-Schlüssel: fd0b9a4a2f5117b2cc187e80e3656b1da854dd1bcbc17680833cc6824b3c4101
+##*fastd-Port: 10000
+##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
+##*Internetanbindung: direkt ipv4
+##*Dienste: dhcp 
+##*Status: online
+
+## VPN GW03
+##*Betreiber: w
+##*Kontakt: 
+##*Servertyp: VPS
+##*Hoster: netcup
+##*Server-IPs: ipv4:  ipv6: 
+##*Standort: Nürnberg
+##*Bandbreite: 
+##*RAM: 
+##*Festplatte: 
+##*Traffik-Limit: flat
+##*fastd-Version: v14
+##*öffentlicher fastd-Schlüssel: 8366360978a5451a6d07bbbfb5b5a5ee761df46644ea394cb252770abb4398ab
+##*fastd-Port: 10000
+##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
+##*Internetanbindung: 
+##*Dienste: 
+##*Status: Testbetrieb
+
+## VPN GW04
+##*Betreiber: mephisto
+##*Kontakt: 
+##*Servertyp: 
+##*Hoster:
+##*Server-IPs: ipv4: 213.166.225.3 ipv6: 2a02:958:0:1::1:3
+##*Standort: 
+##*Bandbreite: 
+##*RAM: 
+##*Festplatte: 
+##*Traffik-Limit: 
+##*fastd-Version: v14
+##*öffentlicher fastd-Schlüssel: 40ebfaf04da006d9150d3d8adeaab0dfa62ca645b416403537cb009bbf2125b5
+##*fastd-Port: 10000
+##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
+##*Internetanbindung: 
+##*Dienste: 
+##*Status: Testbetrieb
