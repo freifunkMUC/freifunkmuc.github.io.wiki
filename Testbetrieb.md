@@ -4,9 +4,11 @@ Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) od
 
 ## Erstinstallation
 - Image von http://37.120.168.150/firmware/images.both.vpn.servers/ herunterladen. Bei neuem Router mit Original-FW "factory"; bei Routern mit schon laufender OpenWRT-Version "sysupgrade". **Unbedingt auf die richtige Hardware-Version achten!!!**
-- Router an gelber Netzwerkbuchse mit Rechner verbinden und Image über Firmware-Update Funktion einspielen 
+- Router an gelber Netzwerkbuchse mit Rechner verbinden 
+- Auf das Werkseitig installierte Webinterface zugreifen. Zugangsdaten stehen in der Regel auf einem Aufkleber am Router, z.B. http://192.168.0.1, Nutzername admin, Passwort admin für TL-WR841.
+- Freifunk-Image über Firmware-Update Funktion einspielen 
 - Rooter bootet neu und startet neu im Gluon Konfigurationsmodus
-- Im Webbrowser http://192.168.1.1 (bzw. 192.168.0.1 für TL-WR841) öffnen.
+- Freifunk Konfigurationsoberfläche im Webbrowser http://192.168.1.1 öffnen.
 - Zunächst im Expert-Tab ein Passwort setzen oder einen SSH Public Key eintragen 
 und ggf. noch ein bisschen dort umsehen
 - Auf der Startseite Name, Mailadresse, und ggf. Standort via Koordinaten eintragen
