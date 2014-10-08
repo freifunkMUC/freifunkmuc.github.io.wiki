@@ -66,7 +66,7 @@ netzwerkseitige Infrastruktur
 ## VPN GW04
 ##*Betreiber: mephisto
 ##*Kontakt: mephisto@mephis.to
-##*Servertyp: HP DL360gen8 / 128gb / Dual Hexacore
+##*Servertyp: VM in XenServer HA Cluster auf HP DL360gen8 / 128gb / Dual Hexacore
 ##*Hoster: selbst
 ##*Server-IPs: ipv4: 213.166.225.3 ipv6: 2a02:958:0:1::1:3
 ##*Standort: Regensburg
