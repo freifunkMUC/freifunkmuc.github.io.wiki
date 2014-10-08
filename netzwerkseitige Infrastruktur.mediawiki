@@ -78,6 +78,6 @@ netzwerkseitige Infrastruktur
 ##*öffentlicher fastd-Schlüssel: 40ebfaf04da006d9150d3d8adeaab0dfa62ca645b416403537cb009bbf2125b5
 ##*fastd-Port: 10000
 ##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
-##*Internetanbindung: 
-##*Dienste: DHCP, DNS, IPV4 VPN GW
+##*Internetanbindung: Ausleitung Internettraffic IPV4 über RelaKKS VPN / Schweden, IPV6 wird derzeit nativ ausgeleitet...
+##*Dienste: DHCP, DNS, RADVD, IPV4 VPN GW
 ##*Status: Testbetrieb
