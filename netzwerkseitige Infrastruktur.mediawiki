@@ -79,5 +79,5 @@ netzwerkseitige Infrastruktur
 ##*fastd-Port: 10000
 ##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
 ##*Internetanbindung: Ausleitung Internettraffic IPV4 über RelaKKS VPN / Schweden, IPV6 wird derzeit nativ ausgeleitet...
-##*Dienste: DHCP, DNS, RADVD, IPV4 VPN GW
+##*Dienste: DHCP, DNS, RADVD, IPV4 VPN GW, Quagga BGPD f. IC-VPN
 ##*Status: Testbetrieb
