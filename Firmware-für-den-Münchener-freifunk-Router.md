@@ -62,6 +62,16 @@ Achtung, nicht nur die jeweilige **Modell-Nummer**, sondern auch die **Versions-
 
 ![Versions-Nummer](https://github.com/spoonicorn/freifunkmuc.github.io/blob/wiki-images/assets/versionsnummer.jpg)
 
+Bisherige Versionen der von Ole gebauten Images:
+
+Datum	        | Version	       |Branch        | bebaut von	| unterschrieben von 	| autom. FW update	| Bemerkung
+ ------------- | -------------------- | ------------ | ------- | ------- | -------- | -------
+29.07.2014	| 0.4+0-exp20140729     | experimental  | Ole	| N/A	| nein	| Initialversion; 
+07.09.2014	| 0.6~exp20140907       | experimental  | 	| N/A	| nein	| Update auf Gluon v0.6
+21.09.2014	| 0.6~exp20140921       | experimental  | 	| N/A	| nein	| 
+26.09.2014	| 0.6~exp20140926       | experimental  | Ole	| N/A	| nein	| gw02 hinzugefügt; Bugfixes
+04.10.2014	| 0.6~exp20141004       | experimental  | Ole	| Ole	| ja	| auto-update der firmware hinzugefügt
+11.10.2014	| 0.6~stable20141011    | experimental  | Ole	| Ole	| ja	| gw3 hinzugefügt; Änderungen im Text; auto-update mirrors; Auto-Updater auf "stable" gesetzt
 
 ## Selbstbau
 
