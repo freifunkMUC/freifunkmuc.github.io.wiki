@@ -117,7 +117,7 @@ Der Key wird am Ende der Einrichtung angezeigt.
 
 ### Eintrag über das Key-Formular
 
-Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alphpa-Stadium und falls es Probleme gibt empfielt sich der manuelle Weg.
+Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alpha-Stadium. Falls es Probleme gibt empfielt sich der manuelle Weg.
 
 http://37.120.168.150/fastd-key-formular/index.php
 
