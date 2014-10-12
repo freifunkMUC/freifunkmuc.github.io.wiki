@@ -6,6 +6,50 @@ Im Moment gibt es noch keine finalen fertigen Images der Münchner Freifunk-Firm
 
 ## Gluon
 
+### Router-Versionen
+
+Derzeit werden als freifunk-Router die folgenden Modelle unterstützt, für die wir auch Images zur Verfügung stellen:
+
+* buffalo-wzr-hp-ag300h-sysupgrade
+* buffalo-wzr-hp-g450h
+* d-link-dir-825-rev-b1
+* linksys-wrt160nl
+* tp-link-tl-mr3020-v1
+* tp-link-tl-mr3040-v1
+* tp-link-tl-mr3040-v2
+* tp-link-tl-mr3220-v1
+* tp-link-tl-mr3420-v1
+* tp-link-tl-mr3420-v2
+* tp-link-tl-wa801n-nd-v2
+* tp-link-tl-wa901n-nd-v2
+* tp-link-tl-wdr3500-v1
+* tp-link-tl-wdr3600-v1
+* tp-link-tl-wdr4300-v1
+* tp-link-tl-wr703n-v1
+* tp-link-tl-wr710n-v1
+* tp-link-tl-wr740n-nd-v1
+* tp-link-tl-wr740n-nd-v3
+* tp-link-tl-wr740n-nd-v4
+* tp-link-tl-wr741n-nd-v1
+* tp-link-tl-wr741n-nd-v2
+* tp-link-tl-wr741n-nd-v4
+* tp-link-tl-wr841n-nd-v3
+* tp-link-tl-wr841n-nd-v5
+* tp-link-tl-wr841n-nd-v7
+* tp-link-tl-wr841n-nd-v8
+* tp-link-tl-wr841n-nd-v9
+* tp-link-tl-wr842n-nd-v1
+* tp-link-tl-wr842n-nd-v2
+* tp-link-tl-wr941n-nd-v2
+* tp-link-tl-wr941n-nd-v3
+* tp-link-tl-wr941n-nd-v4
+* tp-link-tl-wr1043n-nd-v1
+* tp-link-tl-wr1043n-nd-v2
+* ubiquiti-bullet-m
+* ubiquiti-nanostation-m
+* ubiquiti-unifi
+* ubiquiti-unifiap-outdoor
+
 ### Binary-Images von Ole
 
 Ole hat auf seinem gw01 fertig kompilierte Binary-Images liegen. Für alle die mit dem aktuellen Stand rumspielen wollen, jedoch nicht selbst kompilieren wollen/können. Noch liegt allerdings keine finale Version für die weitere Verbreitung vor.
