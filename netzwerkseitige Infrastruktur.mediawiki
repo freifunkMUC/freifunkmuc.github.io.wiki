@@ -83,4 +83,4 @@ netzwerkseitige Infrastruktur
 ##*Status: Testbetrieb
 ##Server SRV01
 ###Dienste
-###* Mumble: 10.80.0.15:64738
+###* Mumble: ffm-intern: 10.80.0.15 oder fdef:ffc0:4fff::15 bzw. ffm-extern: 5.45.105.113 oder 2a03:4000:6:1121::1 Der Port ist immer 64738
