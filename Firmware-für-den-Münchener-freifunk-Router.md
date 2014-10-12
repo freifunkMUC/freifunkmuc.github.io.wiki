@@ -8,19 +8,15 @@ Im Moment gibt es noch keine finalen fertigen Images der Münchner Freifunk-Firm
 
 ### Binary-Images von Ole
 
-Ole hat auf seinem FTP-Server fertig kompilierte Binary-Images liegen. Für alle die mit dem aktuellen Stand rumspielen wollen, jedoch nicht selbst kompilieren wollen/können. Noch liegt allerdings keine finale Version für die weitere Verbreitung vor.
+Ole hat auf seinem gw01 fertig kompilierte Binary-Images liegen. Für alle die mit dem aktuellen Stand rumspielen wollen, jedoch nicht selbst kompilieren wollen/können. Noch liegt allerdings keine finale Version für die weitere Verbreitung vor.
 
-FTP-Root: ftp://www.dreessen.de/
+[Firmware](http://37.120.168.150/firmware/)
 
-Die aktuellen Images um einen Kauf-Router in einen Gluon-freifunk-Router zu verwandeln findet ihr hier im **factory**-Ordner:
-[ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/](ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/)
+Die aktuellen Images um einen Kauf-Router in einen Gluon-freifunk-Router zu verwandeln findet ihr hier im **factory**-Ordner
 
 Achtung, nicht nur die jeweilige **Modell-Nummer**, sondern auch die **Versions-Nummer** ist ausschlaggebend. Diese findet ihr meist auf der Hinterseite des Routers neben der Modellnummer.
 
 ![Versions-Nummer](https://github.com/spoonicorn/freifunkmuc.github.io/blob/wiki-images/assets/versionsnummer.jpg)
-
-Das Image um diesen frisch gekauften Router zu flashen wäre also:
-[ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/gluon-ffm-0.6~exp20140907-tp-link-tl-wr841n-nd-v9.bin](ftp://freifunk:ffmuenchen@www.dreessen.de/testversion_Gluon_2014.3_vom_07092014/factory/gluon-ffm-0.6~exp20140907-tp-link-tl-wr841n-nd-v9.bin)
 
 
 ## Selbstbau
