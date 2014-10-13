@@ -2,6 +2,9 @@
 
 Hier mal bitte alle Logos, etc. posten die es bereits gibt.
 
+## Git Repo
 
-# Übertrag vom alten Wiki
+git@github.com:freifunkMUC/logo_merchandise_ci.git
+
+## Übertrag vom alten Wiki
 
