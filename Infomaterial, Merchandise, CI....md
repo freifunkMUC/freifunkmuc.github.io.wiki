@@ -11,7 +11,10 @@ Hier mal bitte alle Logos, etc. posten die es bereits gibt.
 ### Frauenkirche-Logo
 Frauenkirche mit WLAN-"Strahlen".
 
+
 <img src="https://raw.githubusercontent.com/freifunkMUC/logo_merchandise_ci/master/logos/Frauenkirche_Wifi_highres.png" height="150" />
+[Highres PNG](https://raw.githubusercontent.com/freifunkMUC/logo_merchandise_ci/master/logos/Frauenkirche_Wifi_highres.png)
+[SVG](https://github.com/freifunkMUC/logo_merchandise_ci/raw/master/logos/Frauenkirche_Wifi.svg.gz)
 
 Freue mich über jede Verwendung! Ich glaub man könnte das gut mit dem bestehenden Logo kombinieren um den Bezug zu München zu verstärken, z.B. auf Flyern. Passt farblich auch gut zu dem offiziellen Freifunk-Logo :) Florian.
 
