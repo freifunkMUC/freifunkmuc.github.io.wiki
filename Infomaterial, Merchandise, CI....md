@@ -8,4 +8,4 @@ Hier mal bitte alle Logos, etc. posten die es bereits gibt.
 
 ## Übertrag vom alten Wiki
 
-![ffmuc-logo-svg](https://raw.githubusercontent.com/freifunkMUC/logo_merchandise_ci/master/logos/Ffmuc-logo-vector.svg)
+![ffmuc-logo-svg](https://github.com/freifunkMUC/logo_merchandise_ci/blob/master/logos/Ffmuc-logo-vector.svg)
