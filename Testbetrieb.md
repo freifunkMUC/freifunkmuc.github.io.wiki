@@ -3,7 +3,7 @@
 Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) oder Mailing-Liste!
 
 ## Erstinstallation
-- Image von http://37.120.168.150/firmware/images.both.vpn.servers/ herunterladen. Bei neuem Router mit Original-FW "factory"; bei Routern mit schon laufender OpenWRT-Version "sysupgrade". **Unbedingt auf die richtige Hardware-Version achten!!!**
+- Image von http://37.120.168.150/firmware/stable/ herunterladen. Bei neuem Router mit Original-FW "factory"; bei Routern mit schon laufender OpenWRT-Version "sysupgrade". **Unbedingt auf die richtige Hardware-Version achten!!!**
 - Router an gelber Netzwerkbuchse mit Rechner verbinden 
 - Auf das Werkseitig installierte Webinterface zugreifen. Zugangsdaten stehen in der Regel auf einem Aufkleber am Router, für den TP-Link TL-WR841 z.B. http://192.168.0.1 Nutzername admin, Passwort admin.
 - Freifunk-Image über Firmware-Update Funktion einspielen 
