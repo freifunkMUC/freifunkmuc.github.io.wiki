@@ -26,7 +26,9 @@ Skyline
 
 In Anlehnung an die Logo-Varianten andere Communities erstellte Paula folgende Entwürfe:
 
-    Datei:freifunk-münchen-logo-10.jpg 
+<img src="https://raw.githubusercontent.com/freifunkMUC/logo_merchandise_ci/master/logos/Freifunk-m%C3%BCnchen-logo-10.jpg" height="150" />
+
+[Medium Res JPG](https://raw.githubusercontent.com/freifunkMUC/logo_merchandise_ci/master/logos/Freifunk-m%C3%BCnchen-logo-10.jpg)
 
 Kritik: Die Auswahl der dargestellten Gebäude ist willkürlich und umstritten und beinhaltet sehr viele Kirchtürme.
 
