@@ -32,6 +32,11 @@ In Anlehnung an die Logo-Varianten andere Communities erstellte Paula folgende E
 
 Kritik: Die Auswahl der dargestellten Gebäude ist willkürlich und umstritten und beinhaltet sehr viele Kirchtürme.
 
+### WORK IN PROGRESS
+
+Die anderen Logos findet ihr bis dahin hier:
+https://github.com/freifunkMUC/logo_merchandise_ci/tree/master/logos
+
 ### Münchner-Kindl-Logo
 
 Frnks eher ungelenke Idee das Münchner Kindl inklusive seiner undergroundigen Kapuze als München-Symbol in einem Freifunk-Logo zu verwenden, skizzierte Paula folgendermaßen:
