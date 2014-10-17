@@ -1,4 +1,71 @@
-netzwerkseitige Infrastruktur
+= Gateways =
+== Uebersicht ==
+
+{| class="wikitable"
+! 
+! GW01
+! GW02
+! GW03
+! GW04
+|-
+| Betreiber
+| Ole
+| Frnk
+| w
+| mephisto 
+|-
+| IPv4
+| 37.120.168.150
+| 46.149.23.224
+| ?
+| 213.166.225.3
+|-
+| IPv6
+| 2a03:4000:6:501b::/64
+| nein
+| ?
+| 2a02:958:0:1::1:3
+|-
+| DHCP
+| ja
+| ja
+| nein
+| ja
+|-
+| DNS
+| ja
+| nein
+| nein
+| ja
+|-
+| VPN
+| ja, IPv4
+| ja, IPv4
+| nein
+| ja, IPv4 (IPv6 direkt)
+|-
+| IC-VPN
+| ja
+| nein
+| nein
+| ja
+|-
+| NTP
+| ja
+| nein
+| nein
+| nein
+|-
+| HTTP
+| ja
+<br />(Knotenkarte,
+<br /> Keyformular)
+| nein
+| nein
+| nein
+|}
+
+== Details ==
 # Gateways und Server im Münchener freifunk-Netz
 ## VPN GW01
 ##*Betreiber: Ole
@@ -82,6 +149,9 @@ netzwerkseitige Infrastruktur
 ##*Internetanbindung: Ausleitung Internettraffic IPV4 über RelaKKS VPN / Schweden, IPV6 wird derzeit nativ ausgeleitet...
 ##*Dienste: DHCP, DNS, RADVD, IPV4 VPN GW, Quagga BGPD f. IC-VPN
 ##*Status: Testbetrieb
+
+= Weitere Server =
+
 ##Server SRV01
 ###Dienste
 ###* Mumble: ffm-intern: 10.80.0.15 oder fdef:ffc0:4fff::15 bzw. ffm-extern: 5.45.105.113 oder 2a03:4000:6:1121::1 Der Port ist immer 64738
