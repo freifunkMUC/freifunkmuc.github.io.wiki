@@ -8,6 +8,7 @@ Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) od
 - Auf das Werkseitig installierte Webinterface zugreifen. Zugangsdaten stehen in der Regel auf einem Aufkleber am Router, für den TP-Link TL-WR841 z.B. http://192.168.0.1 Nutzername admin, Passwort admin.
 - Freifunk-Image über Firmware-Update Funktion einspielen 
 - Rooter bootet neu und startet neu im Gluon Konfigurationsmodus
+- Router an blauer Netzwerkbuchse mit Rechner verbinden, und IP am Rechner auf 192.168.1.2/24 konfigurieren.
 - Freifunk Konfigurationsoberfläche im Webbrowser http://192.168.1.1 öffnen.
 - Zunächst im Expert-Tab ein Passwort setzen oder einen SSH Public Key eintragen 
 und ggf. noch ein bisschen dort umsehen
