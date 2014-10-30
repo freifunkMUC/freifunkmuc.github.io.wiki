@@ -13,7 +13,7 @@ Bei Fragen und Problemen einfach via [IRC](irc://space.blafasel.de/#freifunk) od
 und ggf. noch ein bisschen dort umsehen
 - Auf der Startseite Name, Mailadresse, und ggf. Standort via Koordinaten eintragen
 - Nach Klick auf den "Fertig" Button wird der Fastd VPN Key angezeigt. Diesen in dem [[Schlüsselformular|http://37.120.168.150/fastd-key-formular/]] eintragen (Falls das Formular nicht funktionieren sollten, bitte per Mail an Frnk@bk.ru oder mail@dreessen.de schicken).
-- Router startet neu und ist nun nur noch per IPv6 unter [http://[fdef:ffc0:4fff::1]/](http://[fdef:ffc0:4fff::1]/) (über das WLAN muenchen.freifunk.net) erreichbar. Neben neben den eigenen IPs zeigt diese einfache Statusseite auch die die Knoten in direkter Empfangreichweite.
+- Router startet neu und ist nun nur noch per IPv6 unter http://[fdef:ffc0:4fff::1]/ (über das WLAN muenchen.freifunk.net) erreichbar. Neben neben den eigenen IPs zeigt diese einfache Statusseite auch die die Knoten in direkter Empfangreichweite.
 
 ## Aktualisierung
 siehe [Freifunk Hamburg Wiki](http://wiki.freifunk.net/Freifunk_Hamburg/Firmware#Aktualisieren)
