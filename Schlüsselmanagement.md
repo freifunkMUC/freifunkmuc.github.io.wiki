@@ -32,9 +32,11 @@ Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings
 
 http://37.120.168.150/fastd-key-formular/index.php
 
-### Manuell
+### Manuell (Folgenden Abschnitt kann man getrost ignorieren, er dient der Information für den Schlüsselformularadmin, und eignet sich _nicht_ zur Benutzung. 
 
-Falls das Key-Formular nicht funktioniert kann der Schlüssel auch wie folgend beschrieben manuell hinzugefügt werden.
+Das Formular macht nichts anderes als einen GIT-Push nach folgendem Verfahren.
+Selbst kann man das allerdings nicht machen, da das GIT-Passwort nicht mehr öffentlich ist.
+Nur das Formular kennt noch das Passwort :)
 
 1. Es muss eine Datei mit dem Inhalt des Schlüssels erzeugt werden, hier ein Beispiel:
 
@@ -55,7 +57,7 @@ Hier sind die Daten für das Schlüssel-Repro:
         Server: 46.149.18.17
         Repositorium: ~/fastd-keys.git
         User: git
-        Password: xohk9ahrahkeesae4ZaeT7ingeechien
+        Password: ---secure---
 
 Bevor man eincheckt sollte man erstmal auschecken:
 
