@@ -106,6 +106,8 @@ make sollte man im Multi-Threaded Modus ausführen mit -j5 oder -j6 (Quad-Core C
 
 _Jonas: Bei meinem letzten Versuch auf Fedora zu kompilieren gab es Probleme mit dem ar71xx-images. Am Ende habe ich die Fehler mit der '-i' Option von make ignoriert und die anderen images wurden korrekt gebaut._
 
+_Frank: Bei mir wollte er auch noch 'FORCE=1' haben, inklusive '-i' Option, dann liefs durch auf Gentoo._
+
 Dann kann man sich aus dem gluon/images/factory-Verzeichnis das frisch kompilierte Image für seinen Router holen und per Webgui installieren. Wichtig ist dabei auf das Modell + die Revisionsnummer zu achten. z.B. in meinem Fall ein:
 
 TP-Link TL-WRT841ND v9.0
