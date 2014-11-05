@@ -69,6 +69,6 @@ Bei der resultierenden Passwortabfrage ist o.g. Passwort anzugeben. Man findet d
     git commit 
     git push
 
-Der Server wird in Zukunft ca. alle 5 Minuten neu gestartet (wird momentan noch manuell ausgeführt). Ihr solltet euch also spätestens nach dieser Zeit zum Server automatisch verbinden können.
+Der Server alle 5 Minuten neu gestartet. Ihr solltet euch also spätestens nach dieser Zeit zum Server automatisch verbinden können.
 
 Solltet ihr keine Möglichkeit haben die Datei per GIT hochzuladen, dann schreibt einfach eine Mail mit Schlüssel, Routername und Kontakt-Mail-Adresse an einen der fastd-Server-Betreiber. Wir pflegen den Schlüssel dann manuell ein.
