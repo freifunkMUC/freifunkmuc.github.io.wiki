@@ -1,15 +1,5 @@
 # Wiki der freifunk-Community München
 
-## Was ist freifunk und wo alles begann
-
-Freie Netze werden von immer mehr Menschen in Eigenregie aufgebaut und gewartet. Jeder Nutzer im freifunk-Netz stellt seinen WLAN-Router für den Datentransfer der anderen Teilnehmer zur Verfügung. Im Gegenzug kann er oder sie ebenfalls Daten, wie zum Beispiel Text, Musik und Filme über das interne freifunk-Netz übertragen oder über von Teilnehmern eingerichtete Dienste im Netz Chatten, Telefonieren und gemeinsam Onlinegames spielen. Dafür nutzen wir spezielle Mesh Netzwerke.
-
-Viele stellen zudem ihren Internetzugang zur Verfügung und ermöglichen anderen den Zugang zum weltweiten Netz. Freifunk-Netze sind Selbstmach-Netze. Für den Aufbau nutzen wir die freifunk-Firmware auf unseren WLAN-Routern, eine spezielle Linuxdistribution.
-
-Die freifunk-Community ist Teil einer globalen Bewegung für freie Infrastrukturen und offene Funkfrequenzen. Unsere Vision ist die Demokratisierung der Kommunikationsmedien durch freie Netzwerke. Die praktische Umsetzung dieser Idee nehmen freifunk-Communities in der ganzen Welt in Angriff.
-
-Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im Wiki!
-
 # Inhalt
 ## Organisatorisches
 
@@ -34,3 +24,13 @@ Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im
 * [[Techtreff-03 13.10.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-03]]
 * [[Techtreff-02 30.09.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-02]]
 * [[Techtreff-01 21.09.14|http://pad.freifunk.net/p/muc-techtreff-01]]
+
+## Was ist freifunk und wo alles begann
+
+Freie Netze werden von immer mehr Menschen in Eigenregie aufgebaut und gewartet. Jeder Nutzer im freifunk-Netz stellt seinen WLAN-Router für den Datentransfer der anderen Teilnehmer zur Verfügung. Im Gegenzug kann er oder sie ebenfalls Daten, wie zum Beispiel Text, Musik und Filme über das interne freifunk-Netz übertragen oder über von Teilnehmern eingerichtete Dienste im Netz Chatten, Telefonieren und gemeinsam Onlinegames spielen. Dafür nutzen wir spezielle Mesh Netzwerke.
+
+Viele stellen zudem ihren Internetzugang zur Verfügung und ermöglichen anderen den Zugang zum weltweiten Netz. Freifunk-Netze sind Selbstmach-Netze. Für den Aufbau nutzen wir die freifunk-Firmware auf unseren WLAN-Routern, eine spezielle Linuxdistribution.
+
+Die freifunk-Community ist Teil einer globalen Bewegung für freie Infrastrukturen und offene Funkfrequenzen. Unsere Vision ist die Demokratisierung der Kommunikationsmedien durch freie Netzwerke. Die praktische Umsetzung dieser Idee nehmen freifunk-Communities in der ganzen Welt in Angriff.
+
+Und auch du kannst bei Freifunk mitmachen! Wie, das erfährst du hier bei uns im Wiki!
