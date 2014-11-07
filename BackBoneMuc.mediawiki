@@ -33,7 +33,7 @@ Für das Backbone steht der IP-Range 10.80.23.0/24 zur Verfügung
 ! 
 |- 
 ! Nr
-! Linkname
+! SSID
 ! Name 
 ! Model 
 ! Antenne 
