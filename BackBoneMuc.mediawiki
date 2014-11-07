@@ -1,0 +1,70 @@
+Auf dieser Seite ist der Aufbau des Back-Bone von Freifunk München beschrieben
+
+== Info ==
+
+Das BackBoneMuc soll das Funkbasierte Rückgrat von Freifunk München bilden. Es verbindet einzelne Freifunk-Inseln über Linkstrecken im 5 GHz Band.
+
+=== SSID und WPA ===
+
+Damit sich niemand sich (aus versehen) mit einem Device in eine Linkstrecke einbucht und so die Linkstrecke stören würde gibt es folgende Maßnahmen:
+* Die SSID wird nach folgendem Schema aufgebaut: <code>bbmuc.<Name_Master>.<Name_Client></code>
+* Die Strecke wird mit der Passphrase <code>freifunk</code> mit WPA2 verschlüsselt.
+
+=== Hardware ===
+
+Als Hardware eignet sich Grundsätzlich jede 5GHz Hardware, an welche eine Externe Antenne angeschlossen werden kann. Beispielhaft ist hier die NanoBeam M5 von Ubiquiti zu nennen, welche als 2er Set z.B  [https://shop.omg.de/ubiquiti-networks/airmax/nanobeam/ubiquiti-nanobeam-m5-5ghz-16dbi-mimo-2x-nbe-m5-16-bundle/a-13525/ hier] erhältlich ist.
+
+=== Wie kann ich einen Back-Bone Link aufbauen? ===
+
+Grundsätzlich reicht eine Sichtverbindung zwischen den beiden Endpunken aus. Je nach Antenne ist eine Reichweite von bis zu 50km möglich.
+Da die Konfiguration einer Linkstrecke nicht ganz so einfach ist, wie das Einrichten eines Nodes, komme am besten zu einem der monatlichen Treffen und spreche mit jemandem der bereits eine Linkstrecke betreibt.
+
+== Linkstrecken ==
+
+Für das Backbone steht der IP-Range 10.80.23.0/24 zur Verfügung
+
+{| class="wikitable"
+!  
+!  
+! colspan="6"| Host 
+! colspan="6"| Client 
+!
+! 
+! 
+|- 
+! Nr
+! Linkname
+! Name 
+! Model 
+! Antenne 
+! IP 
+! MAC 
+! Koordinaten 
+! Name 
+! Model 
+! Antenne 
+! IP 
+! MAC 
+! Koordinaten 
+! Entfernung 
+! Kanal/Frequenz 
+! Betreiber 
+|-  
+| 01 
+| bbmuc.andznet.muccc 
+| bbmuc.andznet.muccc 
+| NanoBeam M5 
+| int. 16dBi MiMo 
+| 10.80.23.10 
+| 41:18:D6:62:93:C2 
+| 
+| bbmuc.muccc.andznet 
+| NanoBeam M5 
+| int. 16dBi MiMo 
+| 10.80.23.11 
+| 41:18:D6:62:92:DD 
+| 
+| 1.62 km 
+| tbd 
+| andz 
+|}
