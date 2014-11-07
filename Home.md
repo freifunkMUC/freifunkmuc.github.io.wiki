@@ -6,6 +6,7 @@
 ## Technik
 ### [[Firmware für den Münchener-freifunk-Router]]
 ### [[netzwerkseitige Infrastruktur]]
+* [[IP-Ranges]]
 * [[mesh-VPN-Server]]
 * [[Gateway ins Internet]]
 * [[Schlüsselmanagement]]
