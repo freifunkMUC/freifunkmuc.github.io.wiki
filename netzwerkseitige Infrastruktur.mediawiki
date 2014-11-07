@@ -134,13 +134,13 @@
 ## VPN GW04
 ##*Betreiber: mephisto
 ##*Kontakt: mephisto@mephis.to
-##*Servertyp: VM in XenServer HA Cluster auf HP DL360gen8 / 128gb / Dual Hexacore
+##*Servertyp: vm
 ##*Hoster: selbst
 ##*Server-IPs: ipv4: 213.166.225.3 ipv6: 2a02:958:0:1::1:3
 ##*Standort: Regensburg
-##*Bandbreite: 100MBits FD (bald GbE)
-##*RAM: 128GB
-##*Festplatte: Open-E zspof iSCSI SAN 
+##*Bandbreite: 1GbE
+##*RAM: 4GB
+##*Festplatte: MD 
 ##*Traffic-Limit: n/a
 ##*fastd-Version: v14
 ##*öffentlicher fastd-Schlüssel: 40ebfaf04da006d9150d3d8adeaab0dfa62ca645b416403537cb009bbf2125b5
