@@ -13,6 +13,9 @@
 * [[Dienste]]
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
 
+### Anleitungen und Howtos
+* Knotengraph installieren
+
 ## Münchener Freifunk Treffen
 * [[29.10.2014|ffmuc-treffen-2014-10]]
 * [[24.09.2014|ffmuc-treffen-2014-09]]
