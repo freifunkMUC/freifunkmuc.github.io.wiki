@@ -14,6 +14,7 @@
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
 
 ### Anleitungen und Howtos
+* [[mesh-VPN-Server installieren]]
 * [[Test-Checkliste für Gateways]]
 * [[Knotengraph installieren]]
 
