@@ -18,6 +18,7 @@
 * [[Test-Checkliste für Gateways]]
 * [[Knotengraph installieren]]
 * [[Freifunk-Firmware selber bauen]]
+* [[Freifunk-Firmware flashen]]
 
 ## Münchener Freifunk Treffen
 * [[29.10.2014|ffmuc-treffen-2014-10]]
