@@ -17,6 +17,7 @@
 * [[mesh-VPN-Server installieren]]
 * [[Test-Checkliste für Gateways]]
 * [[Knotengraph installieren]]
+* [[fastd-Formular installieren]]
 * [[Freifunk-Firmware selber bauen]]
 * [[Freifunk-Firmware flashen]]
 
