@@ -14,6 +14,7 @@
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
 
 ### Anleitungen und Howtos
+* [[Test-Checkliste für Gateways]]
 * [[Knotengraph installieren]]
 
 ## Münchener Freifunk Treffen
