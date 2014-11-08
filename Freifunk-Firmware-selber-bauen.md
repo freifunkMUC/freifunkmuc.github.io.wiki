@@ -39,14 +39,3 @@ TP-Link TL-WRT841ND v9.0
 Der Router rebootet und unter http://192.168.1.1 ist das Webinterface verfügbar. Die Konfig ist selbsterklärend u. geht mit dem Wizard schnell von der Hand. Man sollte darauf achten, dass unter dem Tap "Expert" als erstes ein root-Passwort gesetzt wird, da zu einem späteren Zeitpunkt sonst nicht auf den Router zugegriffen werden kann.
 Um den Freifunk-Knoten nicht nur über WLAN mit anderen Freifunk-Knoten zu verbinden, sondern das Freifunk-Netz über VPN zu erweitern (kein anderer Freifunk-Hotspot in der Nähe) muss noch der Fastd-Key im Münchner VPN-Server-Repo eingetragen werden.
 Der Key wird am Ende der Einrichtung angezeigt.
-
-## Eintrag der Keys auf den Schlüsselservern
-
-### Eintrag über das Key-Formular
-
-Der einfachste Weg ist der Eintrag über das Key-Formular. Dieses ist allerdings noch im Alpha-Stadium. Falls es Probleme gibt empfielt sich der manuelle Weg.
-
-http://37.120.168.150/fastd-key-formular/index.php
-
-### Manueller Weg + Details zu den Schlüsselservern
-[[Schlüsselmanagement]]
