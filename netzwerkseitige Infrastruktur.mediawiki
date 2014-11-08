@@ -4,9 +4,9 @@
 {| class="wikitable"
 ! 
 ! [[GW01]]
-! GW02
-! GW03
-! GW04
+! [[GW02]]
+! [[GW03]]
+! [[GW04]]
 |-
 | Betreiber
 | Ole
