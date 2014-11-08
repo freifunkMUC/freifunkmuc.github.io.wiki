@@ -12,10 +12,11 @@ und einer funktionierenden VPN-Verbindung zu den aktiven Gateways des Münchener
 Die Software des Knotengraphen liegt bei uns im Git und kann von dort geholt werden:
 
     cd /var/www
-    git clone https://github.com/freifunkMUC/ffmap
+    git clone https://github.com/freifunkMUC/ffmap ffmap
+    chown -R www-data:www-data ffmap
     cd ffmap
 
-Gegebenenfalls sind die definierten Werte "gravity" und "distance" anzupassen:
+Gegebenenfalls sind die vordefinierten Werte "gravity" und "distance" anzupassen:
 
     nano config.js
 
