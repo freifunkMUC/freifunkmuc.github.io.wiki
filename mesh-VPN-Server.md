@@ -89,16 +89,17 @@ Der öffentliche Schlüssel wird nicht für die Konfiguration des fastd-Servers 
     log level warn;
     log to syslog level info;
     interface "mesh-vpn";
-    method "xsalsa20-poly1305";
-    method "aes128-gcm";
+    method "xsalsa20-poly1305"; 
+    #method "aes128-gcm";
+    method "salsa2012+gmac"; # new method, between gateways for the moment (faster)
     bind 0.0.0.0:10000;
     include "secret.conf";
     secure handshakes yes;
     mtu 1426;
     include peers from "peers";
     on up "
-    ip link set up dev $INTERFACE
-    batctl if add $INTERFACE
+     ip link set address 10:80:00:XX:66:66 up dev $INTERFACE        #<--- XX ist anzupassen und durch die IP-Adresse des GW zu ersetzen; also z.B. 10:80:00:11:66:66 für GW01
+     batctl if add $INTERFACE
     ";
 
 Wer seine Konfiguration maßschneidern möchte, der findet eine detaillierte Beschreibung der verfügbaren Optionen am Ende des Textes. Im Unterverzeichnis /etc/fastd/ffm-mesh-vpn/peers werden wir zu einem späteren Zeitpunkt für jeden Client eine Datei mit dem öffentlichen Schlüssel des Clients anlegen:
