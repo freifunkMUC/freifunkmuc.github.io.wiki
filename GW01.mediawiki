@@ -1,0 +1,58 @@
+Gateways und Server im Münchener freifunk-Netz: GW01
+
+{| class="wikitable"
+| Betreiber
+| Ole
+|-
+| Kontakt
+| amperpirat at gmx.de
+|-
+| Servertyp
+| VPS
+|-
+| Hoster
+| Netcup
+|-
+| Server-IPs
+| ipv4: 37.120.168.150 ipv6: 2a03:4000:6:501b::/64
+|-
+| Standort
+| Nürnberg
+|-
+| Bandbreite
+| 100mbps
+|-
+| RAM
+| 512MB
+|-
+| Festplatte
+| 40GB
+|-
+| Traffik-Limit
+| flat
+|-
+| Internet-Anbindung
+| VPN (mullvad - Schweden), ipv4
+|}
+
+
+Dienste: 
+# fastd
+#* Version: v14
+#* öffentlicher fastd-Schlüssel: 0ac59c349980993c99e74e1c5242c39cdd7282fbab0b9575b35762993df510f3
+#* fastd-Port: 10000
+
+# b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
+# dhcp IP-Range: 10.80.50.2 bis 10.80.50.254
+# http
+# IC-VPN
+#* tinc
+#* Quagga 
+#* BGPD
+#ntp
+#DNS
+# FW-update-mirror
+#* ipv6: http://[fdef:ffc0:4fff::11]/firmware/stable/sysupgrade/
+# (ffmap-d3: http://37.120.168.150/ffmap-d3/graph.html - wird umgezogen auf SRV01)
+
+# Status: online
