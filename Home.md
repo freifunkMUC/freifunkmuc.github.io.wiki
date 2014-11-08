@@ -17,6 +17,7 @@
 * [[mesh-VPN-Server installieren]]
 * [[Test-Checkliste für Gateways]]
 * [[Knotengraph installieren]]
+* [[Freifunk-Firmware selber bauen]]
 
 ## Münchener Freifunk Treffen
 * [[29.10.2014|ffmuc-treffen-2014-10]]
