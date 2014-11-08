@@ -3,7 +3,7 @@
 
 {| class="wikitable"
 ! 
-! GW01
+! [[GW01]]
 ! GW02
 ! GW03
 ! GW04
