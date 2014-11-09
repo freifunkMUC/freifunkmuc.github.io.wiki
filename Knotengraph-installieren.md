@@ -1,5 +1,4 @@
 
-
 Installieren der ffmap-d3 Knotenkarte im Münchener Freifunk
 
 Ausgegangen wird von einem Debian Wheezy mit folgenden Paketen
@@ -8,6 +7,8 @@ Ausgegangen wird von einem Debian Wheezy mit folgenden Paketen
 * batman-adv
 
 und einer funktionierenden VPN-Verbindung zu den aktiven Gateways des Münchener Freifunks sowie eines laufenden Webervers mit dem root-Verzeichnis /var/www.
+
+Zudem muss noch alfred installiert werden (apt-get install alfred), hier die [Paketquellen](https://muenster.freifunk.net/wiki/doku.php?id=technik:virtualclient#paketquellen).
 
 Die Software des Knotengraphen liegt bei uns im Git und kann von dort geholt werden:
 
