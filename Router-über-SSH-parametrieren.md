@@ -45,7 +45,8 @@ Bitte achtet darauf, den Dezimalpunkt, wie im Englischen üblich, zu verwenden. 
 `uci commit`
     
 
-Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen. Nach den anpassungen solltet ihr mit ‘reboot' euren Router neu starten, damit die Änderungen auch aktiv werden.
+Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen.
+**Nach den anpassungen solltet ihr mit ‘reboot' euren Router neu starten, damit die Änderungen auch aktiv werden.**
 
 ### Firmware aktualisieren
 geht auch - muss wer anderes tippen
