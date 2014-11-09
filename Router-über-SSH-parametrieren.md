@@ -49,3 +49,7 @@ Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mi
 
 ### Firmware aktualisieren
 geht auch - muss wer anderes tippen
+
+
+Danke nach Mönchengladbach - http://freifunk-moenchengladbach.de/router-ueber-ssh-parametrieren/
+dort abgelegt mit `’`  -  bei mir hat nur `'` funktioniert
