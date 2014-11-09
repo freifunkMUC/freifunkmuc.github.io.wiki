@@ -1,0 +1,51 @@
+Wenn ihr euren Router über SSH erreichbar gemacht habt, in dem ihr SSH-Key oder Passwort definiert habt, könnt ihr darüber einige Einstellungen ändern und anpassen.
+
+Um euch über SSH mit dem Router verbinden zu können, braucht ihr unter Windows einen SSH-Client. PuTTY ist wohl der Client mit der höchsten Verbreitung.
+
+Der Router ist aus seinem(!) freifunk WLAN oder per LAN (gelbe Buchse) per ipv6 zu erreichen:<br>
+`ssh root@fdef:ffc0:4fff::1`
+
+### Name ändern
+      
+`uci set system.@system[0].hostname='FF-MG-MeinRouter'`  
+`uci commit`
+      
+### Geodaten anpassen
+
+`uci set gluon-node-info.@location[0]='location'`  
+`uci set gluon-node-info.@location[0].share_location='1'`  
+`uci set gluon-node-info.@location[0].latitude='51.194653'`  
+`uci set gluon-node-info.@location[0].longitude='6.431345'`  
+`uci commit`
+
+Die Werte für latitude (Breitengrad) und longitude (Längengrad) passt ihr natürlich euren Gegebenheiten an. Die obigen Daten zeigen auf den Alten Markt in Mönchengladbach.
+Bitte achtet darauf, den Dezimalpunkt, wie im Englischen üblich, zu verwenden. Durch setzen von share_location auf 0 könnt ihr das Anzeigen eures Routes auf der Karte deaktivieren.
+
+### Kontaktdaten ändern
+
+`uci set gluon-node-info.@owner[0]='owner'`  
+`uci set gluon-node-info.@owner[0].contact='Hans Mustermann email@hab-ich.net'`  
+`uci commit`
+
+### Bandbreitenbegrenzung konfigurieren
+
+`uci set gluon-simple-tc.mesh_vpn='interface'`  
+`uci set gluon-simple-tc.mesh_vpn.ifname='mesh-vpn'`  
+`uci set gluon-simple-tc.mesh_vpn.enabled='1′`  
+`uci set gluon-simple-tc.mesh_vpn.limit_ingress='50000′`  
+`uci set gluon-simple-tc.mesh_vpn.limit_egress='1000′`  
+`uci commit`
+
+"ingress" ist der Download, "egress" der Upload. Durch setzen von ‘enabled' auf ‘0' wird die Bandbreitenbegrenzung deaktiviert.
+
+### Autoupdate konfigurieren
+    
+`uci set autoupdater.settings.enabled='1′`  
+`uci set autoupdater.settings.branch='stable'`  
+`uci commit`
+    
+
+Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen. Nach den anpassungen solltet ihr mit ‘reboot' euren Router neu starten, damit die Änderungen auch aktiv werden.
+
+### Firmware aktualisieren
+geht auch - muss wer anderes tippen
