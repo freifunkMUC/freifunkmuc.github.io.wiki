@@ -76,5 +76,5 @@ _...ach komm - genug getippt für heute_
 mir egal
 
 #Design
-passt wie es ist
+passt wie es ist  
 chris007 Anpassung find ich schöner 
