@@ -3,7 +3,9 @@ Wenn ihr euren Router über SSH erreichbar gemacht habt, in dem ihr SSH-Key oder
 Um euch über SSH mit dem Router verbinden zu können, braucht ihr unter Windows einen SSH-Client. PuTTY ist wohl der Client mit der höchsten Verbreitung.
 
 Der Router ist aus seinem(!) freifunk WLAN oder per LAN (gelbe Buchse) per ipv6 zu erreichen:<br>
-`ssh root@fdef:ffc0:4fff::1`
+`ssh root@fdef:ffc0:4fff::1`  
+
+**Nach den Anpassungen solltet ihr mit `reboot` euren Router neu starten, damit die Änderungen auch aktiv werden.**
 
 ### Name ändern
       
@@ -45,8 +47,8 @@ Bitte achtet darauf, den Dezimalpunkt, wie im Englischen üblich, zu verwenden. 
 `uci commit`
     
 
-Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen.
-**Nach den anpassungen solltet ihr mit ‘reboot' euren Router neu starten, damit die Änderungen auch aktiv werden.**
+Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen.  
+**Nach den Anpassungen solltet ihr mit `reboot` euren Router neu starten, damit die Änderungen auch aktiv werden.**
 
 ### Firmware aktualisieren
 geht auch - muss wer anderes tippen
