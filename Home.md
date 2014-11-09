@@ -24,7 +24,7 @@
 ## Münchener Freifunk Treffen
 * [[29.10.2014|ffmuc-treffen-2014-10]]
 * [[24.09.2014|ffmuc-treffen-2014-09]]
-* [[27.08.2014]]
+* [[27.08.2014|ffmuc-treffen-2014-08]]
 
 ### Techtreffs
 
