@@ -20,6 +20,7 @@
 * [[fastd-Formular installieren]]
 * [[Freifunk-Firmware selber bauen]]
 * [[Freifunk-Firmware flashen]]
+* [[Router-über-SSH-parametrieren]]
 
 ## Münchener Freifunk Treffen
 * [[29.10.2014|ffmuc-treffen-2014-10]]
