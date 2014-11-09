@@ -22,7 +22,7 @@ Unser Ziel: Der Aufbau und Betrieb eines freien und unabhängigen WLAN Netzes in
 * Internet-Flat per Handy am Ende?
 * Gäste die nur mal schnell…  
 
-### Das es so einfach (und cool?) ist - bin ich schon drin ? Promoten
+### Das es so einfach (und cool?) ist - _bin ich schon drin_ ? Promoten
 **Vorschlag:**  
 Bild von vielen WLANs mit Schloss und ein offenes muenchen.freifunk.net  
    
