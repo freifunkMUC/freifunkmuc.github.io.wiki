@@ -1,3 +1,9 @@
+Es gibt folgende Probleme mit dem Provider:
+a) Der Server sitzt hinter einer NAT Firewall
+b) Die öffentlichen Input und Output IPs sind unterschiedlich!!
+Kein Witz:
+https://greenqloud.zendesk.com/entries/31575826-How-To-Using-and-Understanding-GreenQloud-s-Network-Model
+
 
 {| class="wikitable"
 | Betreiber
