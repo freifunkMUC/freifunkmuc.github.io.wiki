@@ -29,7 +29,7 @@
 
 ### Techtreffs
 
-* [[Techtreff-05 tbd (tbd)|http://pad.freifunk.net/p/muc-techtreff-05]]
+* [[Techtreff-05 07.11.14 (muccc)|http://pad.freifunk.net/p/muc-techtreff-05]]
 * [[Techtreff-04 28.10.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-04]]
 * [[Techtreff-03 13.10.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-03]]
 * [[Techtreff-02 30.09.14 (Mumble)|http://pad.freifunk.net/p/muc-techtreff-02]]
