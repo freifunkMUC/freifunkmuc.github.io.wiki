@@ -53,6 +53,6 @@ Dienste:
 #DNS
 # FW-update-mirror
 #* ipv6: http://[fdef:ffc0:4fff::11]/firmware/stable/sysupgrade/
-# (ffmap-d3: http://37.120.168.150/ffmap-d3/graph.html - wird umgezogen auf SRV01)
+#  ffmap-backend fuer Darstellung auf SRV01
 
 # Status: online
