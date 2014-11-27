@@ -33,6 +33,9 @@ Gateways und Server im Münchener freifunk-Netz: GW01
 |-
 | Internet-Anbindung
 | VPN (mullvad - Schweden), ipv4
+|-
+| sudo Accounts haben
+| Ole, lhampe, mephisto, chris007, frnk
 |}
 
 
