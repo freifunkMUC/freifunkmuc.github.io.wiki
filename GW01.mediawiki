@@ -14,7 +14,7 @@ Gateways und Server im Münchener freifunk-Netz: GW01
 | Netcup
 |-
 | Server-IPs
-| ipv4: 37.120.168.150 ipv6: 2a03:4000:6:501b::/64
+| ipv4: 37.120.168.150 ipv6: 2a03:4000:6:501b::2
 |-
 | Standort
 | Nürnberg
