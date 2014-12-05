@@ -59,10 +59,10 @@ Damit haben wir unserem Gateway die mesh-Routing-Fähigkeit gegeben. Jetzt fehlt
 
 installieren wir das fastd-VPN-Paket aus dem gleichen Repository wie auch die beiden batman-Pakete. Der Tunnel-Server arbeitet (authentifiziert und verschlüsselt) basierend auf je einem Schlüssel-Paar für den Client und den Server, welches für jede einzelne Verbindung eines freifunk-Routers zu unserem Server erstellt werden muss. Wir kümmern uns jetzt zunächst um die Konfiguration des Servers. Mit den Befehlen
 
-    mkdir /etc/fastd/ffm-mesh-vpn
-    mkdir /etc/fastd/ffm-mesh-vpn/peers
+    mkdir /etc/fastd/ffmuc-mesh-vpn
+    mkdir /etc/fastd/ffmuc-mesh-vpn/peers
 
-legen wir die beiden Verzeichnisse an, die für die Konfiguration unseres Netzwerks und einzelnen Peers (Teilnehmer) benötigen. Eigentlich ist der Name des Verzeichnisses ffm-mesh-vpn beliebig wählbar. In München wird allerdings die freifunk-TLD .ffm verwendet; insofern ist es naheliegend, alle Ports, Interfaces und Verzeichnisse entsprechend anzupassen.
+legen wir die beiden Verzeichnisse an, die für die Konfiguration unseres Netzwerks und einzelnen Peers (Teilnehmer) benötigen. Eigentlich ist der Name des Verzeichnisses ffmuc-mesh-vpn beliebig wählbar. In München wird allerdings die freifunk-TLD .ffmuc verwendet; insofern ist es naheliegend, alle Ports, Interfaces und Verzeichnisse entsprechend anzupassen.
 
 Als nächstes generieren wir ein Schlüsselpaar und speichern es in der Datei keys:
 
@@ -102,7 +102,7 @@ Der öffentliche Schlüssel wird nicht für die Konfiguration des fastd-Servers 
      batctl if add $INTERFACE
     ";
 
-Wer seine Konfiguration maßschneidern möchte, der findet eine detaillierte Beschreibung der verfügbaren Optionen am Ende des Textes. Im Unterverzeichnis /etc/fastd/ffm-mesh-vpn/peers werden wir zu einem späteren Zeitpunkt für jeden Client eine Datei mit dem öffentlichen Schlüssel des Clients anlegen:
+Wer seine Konfiguration maßschneidern möchte, der findet eine detaillierte Beschreibung der verfügbaren Optionen am Ende des Textes. Im Unterverzeichnis /etc/fastd/ffmuc-mesh-vpn/peers werden wir zu einem späteren Zeitpunkt für jeden Client eine Datei mit dem öffentlichen Schlüssel des Clients anlegen:
 
     key "INCOMING_CONNECTION_PARTNER_PUBLIC_KEY";
 
