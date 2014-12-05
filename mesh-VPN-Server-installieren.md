@@ -96,7 +96,7 @@ Der öffentliche Schlüssel wird nicht für die Konfiguration des fastd-Servers 
     include "secret.conf";
     secure handshakes yes;
     mtu 1426;
-    include peers from "peers";
+    include peers from "/etc/fastd/ffmuc-mesh-vpn/peers/";
     on up "
      ip link set address 10:80:00:XX:66:66 up dev $INTERFACE        #<--- XX ist anzupassen und durch die IP-Adresse des GW zu ersetzen; also z.B. 10:80:00:11:66:66 für GW01
      batctl if add $INTERFACE
