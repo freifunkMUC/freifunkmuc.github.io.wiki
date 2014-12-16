@@ -5,4 +5,4 @@ Noch offen: 32,75 €
 
    * Jonas ( 5€ )
    * andz ( 10 EUR )
-   * trino (27,75 €)
+   * trino ( 32,75 €)
