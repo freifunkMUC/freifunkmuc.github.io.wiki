@@ -35,10 +35,10 @@ Bitte achtet darauf, den Dezimalpunkt, wie im Englischen üblich, zu verwenden. 
 `uci set gluon-simple-tc.mesh_vpn.ifname='mesh-vpn'`  
 `uci set gluon-simple-tc.mesh_vpn.enabled='1′`  
 `uci set gluon-simple-tc.mesh_vpn.limit_ingress='50000′`  
-`uci set gluon-simple-tc.mesh_vpn.limit_egress='1000′`  
+`uci set gluon-simple-tc.mesh_vpn.limit_egress='1000'`  
 `uci commit`
 
-"ingress" ist der Download, "egress" der Upload. Durch setzen von ‘enabled' auf ‘0' wird die Bandbreitenbegrenzung deaktiviert.
+"ingress" ist der Download, "egress" der Upload. Durch setzen von 'enabled' auf '0' wird die Bandbreitenbegrenzung deaktiviert.
 
 ### Autoupdate konfigurieren
     
