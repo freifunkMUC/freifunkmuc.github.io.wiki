@@ -14,7 +14,7 @@ In einem einfachen Wahlverfahren, bei dem man fuer einen Kandidaten stimmt, wuer
 Der Kandidat von der eigentlich weniger gewollten Partei b gewinnt somit.
 
 Die Schulze-Methode loest dieses Paradoxon jedoch in einem einzigen Wahlgang. Kandidat A Waehler koennen Kandidat B darin als 2. Praeferenz eintragen, Kandidat B Waehler wiederum Kandidat A als 2. Praeferenz.
-Insgesamt besiegen die Stimmzettel der Kandidaten von Partei a somit Kandidaten C, und der Sieger wird ermittelt indem Kandidat A und Kandidat B gegenueber gestellt werden.
+Insgesamt besiegen die Stimmzettel der Kandidaten von Partei a somit Kandidaten C, und der Sieger wird in der Gegenueberstellung von Kandidat A und Kandidat B ermittelt.
 Da Kandidat A oefter ueber B gewinnt, als Kandidat B ueber A, gewinnt Kandidat A die Wahl.
 Und dies ist der fuehrende Kandidat von der populaereren Partei a.
 
