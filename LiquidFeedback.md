@@ -19,7 +19,7 @@ Da Kandidat A oefter ueber B gewinnt, als Kandidat B ueber A, gewinnt Kandidat A
 Und dies ist der fuehrende Kandidat von der populaereren Partei a.
 
 ## Unterschiede in lqfb
-lqfb verwendet zwar zur entgueltigen Stimmauszaehlung die Schulze-Methode, zusaetzlich gibt es jedoch die Moeglichkeit Kandidaten von der endgueltigen Stimmauszaehlung fernzuhalten. Die geschieht wenn mehr Waehler einen Vorschlag in die Ablehnungsbox gepackt haben, als in die Zustimmungsbox. Fuer die Stimmauszaehlung der zugelassenen Kandidaten wiederum ist dann nur die Reihenfolge der Kandidaten auf einem Stimmzettel wichtig.
+lqfb verwendet zwar zur endgueltigen Stimmauszaehlung die Schulze-Methode, zusaetzlich gibt es jedoch die Moeglichkeit Kandidaten von der endgueltigen Stimmauszaehlung fernzuhalten. Die geschieht wenn mehr Waehler einen Vorschlag in die Ablehnungsbox gepackt haben, als in die Zustimmungsbox. Fuer die Stimmauszaehlung der zugelassenen Kandidaten wiederum ist dann nur die Reihenfolge der Kandidaten auf einem Stimmzettel wichtig.
 
 ## Externe Links
 * [Schulze-Methode](http://tarzun.de/archives/560-Schulze-Methode-Hae,-wie-gehtn-das.html)
