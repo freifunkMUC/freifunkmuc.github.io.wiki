@@ -21,6 +21,11 @@ Und dies ist der fuehrende Kandidat von der populaereren Partei a.
 ## Unterschiede in lqfb
 lqfb verwendet zwar zur entgueltigen Stimmauszaehlung die Schulze-Methode, zusaetzlich gibt es jedoch die Moeglichkeit Kandidaten von der endgueltigen Stimmauszaehlung fernzuhalten. Die geschieht wenn mehr Waehler einen Vorschlag in die Ablehnungsbox gepackt haben, als in die Zustimmungsbox. Fuer die Stimmauszaehlung der zugelassenen Kandidaten wiederum ist dann nur die Reihenfolge der Kandidaten auf einem Stimmzettel wichtig.
 
+## Externe Links
+* [Schulze-Methode](http://tarzun.de/archives/560-Schulze-Methode-Hae,-wie-gehtn-das.html)
+* [Praeferenzwahl](http://blog.nlohmann.me/20130219/wahlverfahren/#prferenzwahl)
+* [Piratenpartei Erlaeuterung aus der Wahl- und Geschaeftsordnung](https://wiki.piratenpartei.de/BE:Wahl-_und_Gesch%C3%A4ftsordnung#Anlage_A)
+
 # Benutzeroberflaeche
 ## Abstimmung
 ![abstimmung.gif](https://github.com/freifunkMUC/freifunkmuc.github.io/blob/master/assets/lqfb/abstimmung.gif)
