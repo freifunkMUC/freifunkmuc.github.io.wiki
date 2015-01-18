@@ -14,6 +14,48 @@ Damit sich niemand sich (aus versehen) mit einem Device in eine Linkstrecke einb
 
 Als Hardware eignet sich Grundsätzlich jede 5GHz Hardware, an welche eine Externe Antenne angeschlossen werden kann. Beispielhaft ist hier die NanoBeam M5 von Ubiquiti zu nennen, welche als 2er Set z.B  [https://shop.omg.de/ubiquiti-networks/airmax/nanobeam/ubiquiti-nanobeam-m5-5ghz-16dbi-mimo-2x-nbe-m5-16-bundle/a-13525/ hier] erhältlich ist.
 
+=== Kanäle ===
+
+In Deutschland sind folgende Kanäle für Outdoorbenutzung zugelassen:
+{|
+! align="left"| Kanal
+! Frequenz (MHz)
+|-
+|100 	
+|5500 	
+|-
+|104 	
+|5520 	
+|-
+|108 	
+|5540 	
+|-
+|112 	
+|5560 	
+|-
+|116 	
+|5580 	
+|-
+|120 	
+|5600 	
+|-
+|124 	
+|5620
+|-
+|128 	
+|5640 	
+|-
+|132 	
+|5660
+|-
+|136 	
+|5680 	
+|-
+|140 	
+|5700
+|}
+
+
 === Wie kann ich einen Back-Bone Link aufbauen? ===
 
 Grundsätzlich reicht eine Sichtverbindung zwischen den beiden Endpunken aus. Je nach Antenne ist eine Reichweite von bis zu 50km möglich.
