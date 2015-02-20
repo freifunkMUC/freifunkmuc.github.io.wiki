@@ -47,6 +47,30 @@ Bitte achtet darauf, den Dezimalpunkt, wie im Englischen üblich, zu verwenden. 
 `uci commit`
     
 
+### Mesh on WAN konfigurieren
+
+`uci set network.mesh_wan.auto=1`  
+`uci commit`  
+
+(mit 0 statt 1 lässt sich das ganze auch wieder ausschalten)
+
+### WAN via private WLAN (erst mit v2015.1)
+
+`uci set wireless.wan_radio0=wifi-iface`  
+`uci set wireless.wan_radio0.device=radio0`  
+`uci set wireless.wan_radio0.network=wan`  
+`uci set wireless.wan_radio0.mode=ap`  
+`uci set wireless.wan_radio0.encryption=psk2`  
+`uci set wireless.wan_radio0.ssid="$SSID"`  
+`uci set wireless.wan_radio0.key="$KEY"`  
+`uci set wireless.wan_radio0.disabled=0`  
+`uci commit`  
+`wifi`  
+
+`$SSID` <- Durch eueren WLAN-Namen ersetzen  
+`$KEY`  <- Durch das Passwort ersetzen
+
+
 Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mit einem einzelnen ‘uci commit' abschließen.  
 **Nach den Anpassungen solltet ihr mit `reboot` euren Router neu starten, damit die Änderungen auch aktiv werden.**
 
