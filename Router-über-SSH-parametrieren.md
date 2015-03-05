@@ -80,3 +80,6 @@ geht auch - muss wer anderes tippen
 
 Danke nach Mönchengladbach - http://freifunk-moenchengladbach.de/router-ueber-ssh-parametrieren/
 dort abgelegt mit `’`  -  bei mir hat nur `'` funktioniert
+
+### "Commandline administration" Artikel des "freifunk-gluon" Wikis:
+https://github.com/freifunk-gluon/gluon/wiki/Commandline-administration
