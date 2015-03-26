@@ -1,4 +1,12 @@
-## Selbstbau
+## Firmware bauen
+
+```
+$ git clone https://github.com/freifunkMUC/site-ffm.git site-ffm
+$ cd site-ffm
+$ make
+```
+
+## Selbstbau (VERALTET)
 
 Die Lübecker haben eine recht gute Anleitung zum bauen von Gluon im Netz die ich hier mal für die Münchner abgekürzt und leicht modifiziert habe. Es ist auf jeden Fall empfehlenswert sich auch das Original anzusehen:
 
