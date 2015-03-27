@@ -9,7 +9,7 @@ Der Router ist aus seinem(!) freifunk WLAN oder per LAN (gelbe Buchse) per ipv6 
 
 ### Name ändern
       
-`uci set system.@system[0].hostname='FF-MG-MeinRouter'`  
+`uci set system.@system[0].hostname='FF-MUC-MeinRouter'`  
 `uci commit`
       
 ### Geodaten anpassen
@@ -75,11 +75,16 @@ Natürlich könnt ihr auch mehrere Einstellungen zusammen ändern und am Ende mi
 **Nach den Anpassungen solltet ihr mit `reboot` euren Router neu starten, damit die Änderungen auch aktiv werden.**
 
 ### Firmware aktualisieren
-geht auch - muss wer anderes tippen
+    cd /tmp/
+    wget http://firmware.ffmuc.net/stable/sysupgrade/gluon-ffmuc-v2015.2-tp-link-tl-wr841n-nd-v9-sysupgrade.bin
+    echo 3 > /proc/sys/vm/drop_caches
+    sysupgrade gluon-ffmuc-v2015.2-tp-link-tl-wr841n-nd-v9-sysupgrade.bin
+
+URL und Dateiname müssen  durch passende `sysupgrade` Firmware für euer Gerät (http://freifunk-muenchen.de/firmware/, rechte Spalte) ersetzt werden. 
+
+### "Commandline administration" Artikel des "freifunk-gluon" Wikis:
+https://github.com/freifunk-gluon/gluon/wiki/Commandline-administration
 
 
 Danke nach Mönchengladbach - http://freifunk-moenchengladbach.de/router-ueber-ssh-parametrieren/
 dort abgelegt mit `’`  -  bei mir hat nur `'` funktioniert
-
-### "Commandline administration" Artikel des "freifunk-gluon" Wikis:
-https://github.com/freifunk-gluon/gluon/wiki/Commandline-administration
