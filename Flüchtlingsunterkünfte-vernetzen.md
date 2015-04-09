@@ -6,6 +6,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 
   + Hannes (_HaMF_)
   + Matthias 
+  + b0
   + …
 
 ## Vorgeschlagener Ablauf
