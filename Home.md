@@ -2,6 +2,7 @@
 
 # Inhalt
 ## Organisatorisches
+[[Flüchtlingsunterkünfte vernetzen]]
 
 ## Technik
 ### [[Firmware für den Münchener-freifunk-Router]]
