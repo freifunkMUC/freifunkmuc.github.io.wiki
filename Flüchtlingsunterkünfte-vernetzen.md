@@ -5,6 +5,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 ## Ich mache mit
 
   + Hannes (_HaMF_)
+  + Matthias 
   + …
 
 ## Vorgeschlagener Ablauf
