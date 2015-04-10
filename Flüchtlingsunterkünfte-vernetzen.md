@@ -45,6 +45,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 * http://www.refugio-muenchen.de/index.php (Jörg: bin gelegentlich im Eine-Welt-Haus und habe mitbekommen, dass die Gruppe Refugio e.V. unter den diesbezüglichen NGOs Respekt genießt - ich frage die mal an, ob es einen Ansprechpartner gibt.
 Ciao, Jörg)
 * http://www.fluechtlingsrat-bayern.de/wir-ueber-uns.html
+* http://fluechtlingshilfe-muenchen.de/
 * Infotelefon für Bürgeranfragen zum Thema Flüchtlinge Tel.: 089 233-48899 E-Mail: info-fluechtlinge@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge.html)
 * Landeshauptstadt München - Sozialreferat - Bürgerschaftliches Engagement und Konfliktmanagement
 Franziskanerstraße 8 - 81669 München Tel.: 089 233-40634 oder 089 233-40238 E-Mail: eva.juesten@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html)
