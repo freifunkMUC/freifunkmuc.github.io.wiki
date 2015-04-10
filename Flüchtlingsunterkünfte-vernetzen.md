@@ -36,8 +36,13 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 ### 0. Erfahrungen
 
 ### 1. Standorte und Kontakte
+
+#### Übersicht
+* Karte von Unterkünften in München: http://www.br.de/nachrichten/fluechtlingsunterkuenfte-muenchen-100.html
+* https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html
+
 #### Schwabhausen
-http://www.gemeinde-schwabhausen.com/asylbewerber/
+http://www.gemeinde-schwabhausen.com/asylbewerbeer/
 Dennis stellt ersten Kontakt her.
 
 ### 1.2 Übergeordnete Kontakte (Stadt, Land, Kirche, …)
