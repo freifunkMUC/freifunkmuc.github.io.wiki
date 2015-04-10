@@ -7,6 +7,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
   + Hannes (_HaMF_)
   + Matthias 
   + b0
+  + Dennis (midzer)
   + …
 
 ## Vorgeschlagener Ablauf
@@ -34,5 +35,8 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 ### 0. Erfahrungen
 
 ### 1. Standorte und Kontakte
+#### Schwabhausen
+http://www.gemeinde-schwabhausen.com/asylbewerber/
+Dennis stellt ersten Kontakt her.
 
 ### 1.2 Übergeordnete Kontakte (Stadt, Land, Kirche, …)
