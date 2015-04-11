@@ -36,31 +36,15 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
 ### 0. Erfahrungen
 
 ### 1. Standorte und Kontakte
-|Name | Art | Personen | Adresse | Link ffmap|
-|-----|-----|----------|---------|-----------|
-|bayernkaserne|Erstaufnahmestelle|1200|heidemannstraße 50,80939 münchen|http://map.freifunk-muenchen.de/geomap.html?lat=48.198&lon=11.598|
-|DP Sankt-Veit-Straße|Erstaufnahmestelle|250|St.-Veit-Str 46 |http://map.freifunk-muenchen.de/geomap.html?lat=48.121&lon=11.642 |
-|DP Funkkaserne, Frankfurter Ring|Erstaufnahmestelle|300|Frankfurter Ring 218 (?) |http://map.freifunk-muenchen.de/geomap.html?lat=48.186&lon=11.599 |
-|DP Mc Graw-Kaserne|Erstaufnahmestelle|300| | |
-|DP Am Moosfeld|Erstaufnahmestelle, derzeit geschlossen wegen Renovierung|? | | |
-|DP Messe-Parkplatz Ost|Erstaufnahmestelle, bis August 2015|350| | |
-|Ankunftszentrum Baierbrunner Straße||230| | |
-#### Übersicht Flüchtlingsunterkünfte
-* Karte von Unterkünften in München: http://www.br.de/nachrichten/fluechtlingsunterkuenfte-muenchen-100.html
-* https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html
+Siehe [[flucht-standorte]]
 
-#### Organisationen & Kontakte
+
+### 1.2 Übergeordnete Kontakte (Stadt, Land, Kirche, …)
 * http://www.refugio-muenchen.de/index.php (Jörg: bin gelegentlich im Eine-Welt-Haus und habe mitbekommen, dass die Gruppe Refugio e.V. unter den diesbezüglichen NGOs Respekt genießt - ich frage die mal an, ob es einen Ansprechpartner gibt.
-Ciao, Jörg)
-* http://www.fluechtlingsrat-bayern.de/wir-ueber-uns.html
-* http://fluechtlingshilfe-muenchen.de/
+Ciao, Jörg).
+* http://www.fluechtlingsrat-bayern.de/wir-ueber-uns.html: Hannes stellt Kontakt her (bis 2015-04-14)
+* http://fluechtlingshilfe-muenchen.de/: Hannes stellt Kontakt her (bis 2015-04-14)
 * Infotelefon für Bürgeranfragen zum Thema Flüchtlinge Tel.: 089 233-48899 E-Mail: info-fluechtlinge@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge.html)
 * Landeshauptstadt München - Sozialreferat - Bürgerschaftliches Engagement und Konfliktmanagement
 Franziskanerstraße 8 - 81669 München Tel.: 089 233-40634 oder 089 233-40238 E-Mail: eva.juesten@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html)
-
-
-#### Schwabhausen
-http://www.gemeinde-schwabhausen.com/asylbewerbeer/
-Dennis stellt ersten Kontakt her.
-
-### 1.2 Übergeordnete Kontakte (Stadt, Land, Kirche, …)
+* [Schwabhausen Hilfskreis](http://www.gemeinde-schwabhausen.com/asylbewerbeer/): Dennis stellt ersten Kontakt her.
