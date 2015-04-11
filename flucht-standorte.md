@@ -30,12 +30,12 @@
 |[Dreilingsweg 14](http://map.freifunk-muenchen.de/geomap.html?lat=48.164293&lon=11.434574)| 160 Personen| 2015||||
 |[Schatzbogen 29](http://map.freifunk-muenchen.de/geomap.html?lat=48.135099&lon=11.668118)| in Abklärung mit der Regierung von Oberbayern noch offen,| 2015/16||||
 |[Fauststraße 90](http://map.freifunk-muenchen.de/geomap.html?lat=48.097211&lon=11.682361)| 80 Personen| ab sofort||||
-|[Bayernkaserne Haus 12](http://map.freifunk-muenchen.de/geomap.html?lat=48.201269&lon=11.593876)| 420 Personen, außerdem ist die Bayernkaserne Erstaufnahmestelle für Flüchtlinge, Kapazität 2.272 Personen|ort (schon seit 1.11.2010)||||
-|[Bayerbrunner Straße 14](http://map.freifunk-muenchen.de/geomap.html?lat=48.098705&lon=11.532544)|200 Personen,|ort||||
+|[Bayernkaserne Haus 12](http://map.freifunk-muenchen.de/geomap.html?lat=48.201269&lon=11.593876)| 420 Personen, außerdem ist die Bayernkaserne Erstaufnahmestelle für Flüchtlinge, Kapazität 2.272 Personen|sofort (schon seit 1.11.2010)||||
+|[Bayerbrunner Straße 14](http://map.freifunk-muenchen.de/geomap.html?lat=48.098705&lon=11.532544)|200 Personen|sofort||||
 |[Sankt-Veit-Straße 46](http://map.freifunk-muenchen.de/geomap.html?lat=48.121202&lon=11.641469)|250 Personen| im Dezember 2014||||
 |[Frankfurter ring 200](http://map.freifunk-muenchen.de/geomap.html?lat=48.188592&lon=11.586656)|300 Personen| frühestens 2019||||
 |[Am Neubruch 33](http://map.freifunk-muenchen.de/geomap.html?lat=48.191461&lon=11.491625)| 140 Personen,| ab sofort||||
-|[Stösserstraße](http://map.freifunk-muenchen.de/geomap.html?lat=48.221791&lon=11.556396)|46 Personen|ort||||
+|[Stösserstraße](http://map.freifunk-muenchen.de/geomap.html?lat=48.221791&lon=11.556396)|46 Personen|sofort||||
 |[Georg-Reismüller-Straße 40](http://map.freifunk-muenchen.de/geomap.html?lat=48.193628&lon=11.464764)|80 Personen| ab sofort||||
 |[Am Moosfeld 37](http://map.freifunk-muenchen.de/geomap.html?lat=48.133037&lon=11.662036)|350 Personen,| ab sofort||||
 |[Hiltenspergerstraße 80](http://map.freifunk-muenchen.de/geomap.html?lat=48.166158&lon=11.566955)|80 Personen,| ab sofort||||
