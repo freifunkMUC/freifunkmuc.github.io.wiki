@@ -53,4 +53,5 @@ Ciao, Jörg).
 * Infotelefon für Bürgeranfragen zum Thema Flüchtlinge Tel.: 089 233-48899 E-Mail: info-fluechtlinge@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge.html)
 * Landeshauptstadt München - Sozialreferat - Bürgerschaftliches Engagement und Konfliktmanagement
 Franziskanerstraße 8 - 81669 München Tel.: 089 233-40634 oder 089 233-40238 E-Mail: eva.juesten@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html)
+* Caritas: Hotline 0800 0005802 Evtl auch: fwz-ost@caritasmuenchen.de oder Tel.: 089 – 92 00 46 -30: Hannes (bis 2015-04-14)
 * [Schwabhausen Hilfskreis](http://www.gemeinde-schwabhausen.com/asylbewerbeer/): Dennis stellt ersten Kontakt her.
