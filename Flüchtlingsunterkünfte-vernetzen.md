@@ -11,6 +11,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
   + Jörg (smallworld45)
   + Sebastian (iggy)
   + ole
+  + Jonas
 
 ## Vorgeschlagener Ablauf
 
