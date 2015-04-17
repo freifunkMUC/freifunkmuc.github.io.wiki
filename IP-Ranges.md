@@ -69,6 +69,7 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.33.2: ffmuc VOIP service
 * 10.80.33.3: openvpn server für Freifunk-Clients
 * 10.80.33.4: statische ipv4 (Johann: vs@von-ems.de); Verwendung: VOIP
+* 10.80.33.5: Virtualisierer [[lianic-srv]]
 
     
 ### Reservierung für Linkstrecken - 10.80.33.128 .. 10.80.33.254
@@ -102,7 +103,6 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 ### 10.80.0.129 bis 10.80.0.253 (10.80.0.128/25): Server
 * 10.80.0.129: [[SRV01]]
 * 10.80.0.130: [[fpletz-srv]]
-* 10.80.0.131: [[lianic-srv]]
 
 ### 10.80.23.0/24: Linkstrecken
 
