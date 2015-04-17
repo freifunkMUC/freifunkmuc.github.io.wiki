@@ -15,7 +15,7 @@ Bei einem /19er Subnetting ergeben sich folgende Netze aus unserem 10.80.0.0/16:
 * L2 Partition 8:    10.80.224.0/19 (frei)
 
 ## L2 Partition 1:    10.80.0.0/19 (reserviert für legacy network bat14)
-Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet!!!
+Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet!!! Infos hierüber am Ende der Seite.
 
 ## L2 Partition 2:    10.80.32.0/19 (bat15-1)
 * L2 Partition Prefix: 10.80.32.0/19
@@ -25,21 +25,21 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.32.1 bis 10.80.32.20  Gateways und Dienste sowie Inter-GW Routing Transfernetz
 
 **Gateways**
-GW01: 10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole)     ** derzeit noch im BAT14-Netz ** 
-GW02: 10.80.32.12 extern: 213.166.225.5 / 2a02:958:0:1::1:5 (mephisto)
-GW03: 10.80.32.13 extern: (fpletz)
-GW04: 10.80.32.14
-GW05: 10.80.32.15 extern: 5.45.111.192 / 2a03:4000:6:215b::1 (ole)
-GW06: 10.80.32.16 
-GW07: 10.80.32.17 extern: 46.38.234.101 / 2a03:4000:2:2d::1 (Ole)
-GW08: 10.80.32.18 extern: 46.38.240.165 / 2a03:4000:7:34::1 (Ole)
-GW09: 10.80.32.19 extern: 46.38.240.90 / 2a03:4000:7:35::1 (Ole)
-GW10: 10.80.32.20 extern: 37.120.177.171 / 2a03:4000:6:804b::1 (Ole --- test, nicht produktiv derzeit)
-GW11: 10.80.32.21
-GW12: 10.80.32.22
-GW13: 10.80.32.23 
-GW14: 10.80.32.24 
-GW15: 10.80.32.25 extern: 37.120.170.120 (lhampe)
+* GW01: 10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole)     ** derzeit noch im BAT14-Netz ** 
+* GW02: 10.80.32.12 extern: 213.166.225.5 / 2a02:958:0:1::1:5 (mephisto)
+* GW03: 10.80.32.13 extern: (fpletz)
+* GW04: 10.80.32.14
+* GW05: 10.80.32.15 extern: 5.45.111.192 / 2a03:4000:6:215b::1 (ole)
+* GW06: 10.80.32.16 
+* GW07: 10.80.32.17 extern: 46.38.234.101 / 2a03:4000:2:2d::1 (Ole)
+* GW08: 10.80.32.18 extern: 46.38.240.165 / 2a03:4000:7:34::1 (Ole)
+* GW09: 10.80.32.19 extern: 46.38.240.90 / 2a03:4000:7:35::1 (Ole)
+* GW10: 10.80.32.20 extern: 37.120.177.171 / 2a03:4000:6:804b::1 (Ole --- test, nicht produktiv derzeit)
+* GW11: 10.80.32.21
+* GW12: 10.80.32.22
+* GW13: 10.80.32.23 
+* GW14: 10.80.32.24 
+* GW15: 10.80.32.25 extern: 37.120.170.120 (lhampe)
 
 ### DHCP-Ranges
 * 10.80.34.0 bis 10.80.35.255: DHCP-Range für GW01
