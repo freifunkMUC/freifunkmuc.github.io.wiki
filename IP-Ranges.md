@@ -5,14 +5,14 @@ IPv4: 10.80.0.0/16
 
 ## Partitionen im FFMUC-Netz
 Bei einem /19er Subnetting ergeben sich folgende Netze aus unserem 10.80.0.0/16:    
-L2 Partition 1:    10.80.0.0/19 (reserviert für legacy network bat14)
-L2 Partition 2:    10.80.32.0/19 (bat15-1)
-L2 Partition 3:    10.80.64.0/19 (frei)
-L2 Partition 4:    10.80.96.0/19 (frei)
-L2 Partition 5:    10.80.128.0/19 (frei)
-L2 Partition 6:    10.80.160.0/19 (frei)
-L2 Partition 7:    10.80.192.0/19 (frei)
-L2 Partition 8:    10.80.224.0/19 (frei)
+* L2 Partition 1:    10.80.0.0/19 (reserviert für legacy network bat14)
+* L2 Partition 2:    10.80.32.0/19 (bat15-1)
+* L2 Partition 3:    10.80.64.0/19 (frei)
+* L2 Partition 4:    10.80.96.0/19 (frei)
+* L2 Partition 5:    10.80.128.0/19 (frei)
+* L2 Partition 6:    10.80.160.0/19 (frei)
+* L2 Partition 7:    10.80.192.0/19 (frei)
+* L2 Partition 8:    10.80.224.0/19 (frei)
 
 ## IPv4-Ranges und -Adressen
 ### 10.80.0.1 bis 10.80.0.126 (10.80.0.0/25): Gateways
