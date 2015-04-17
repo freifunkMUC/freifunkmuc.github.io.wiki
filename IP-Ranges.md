@@ -21,11 +21,16 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * L2 Partition Prefix: 10.80.32.0/19
 * L2 Partition Netmask: 255.255.224.0
 
-### IP-Adressen der Gateways
-* 10.80.32.1 bis 10.80.32.20  Gateways und Dienste sowie Inter-GW Routing Transfernetz
+### IP-Adressen Übersicht
+* 10.80.32.1 .. 10.80.32.9  Reserviert/Transfernetz/stuff
+* 10.80.32.10 .. 10.80.32.25  Gateways 
+* 10.80.32.26 .. 10.80.33.127  Services
+* 10.80.33.128 .. 10.80.33.254 Linkstrecken
+* 10.80.34.1 .. 10.80.63.255  DHCP-Ranges
 
+### IP-Adressen der Gateways
 **Gateways**
-* GW01: 10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole)     ** derzeit noch im BAT14-Netz ** 
+* GW01: 10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole) ** derzeit noch im BAT14-Netz ** 
 * GW02: 10.80.32.12 extern: 213.166.225.5 / 2a02:958:0:1::1:5 (mephisto)
 * GW03: 10.80.32.13 extern: (fpletz)
 * GW04: 10.80.32.14
@@ -41,7 +46,7 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * GW14: 10.80.32.24 
 * GW15: 10.80.32.25 extern: 37.120.170.120 (lhampe)
 
-### DHCP-Ranges
+**DHCP-Ranges**
 * 10.80.34.0 bis 10.80.35.255: DHCP-Range für GW01
 * 10.80.36.0 bis 10.80.37.255: DHCP-Range für GW02
 * 10.80.38.0 bis 10.80.39.255: DHCP-Range für GW03
@@ -59,12 +64,13 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.62.0 bis 10.80.63.255: DHCP-Range für GW15
 
 ### Zuteilung/Reservierung von statischen IP-Adressen für Services:
+**Range: 10.80.32.26 .. 10.80.33.127**
 * 10.80.33.1: 2TB RAID5 NAS, public als exchange und zum Testen (ole)
 * 10.80.33.2: ffmuc VOIP service
 * 10.80.33.3: openvpn server für Freifunk-Clients
 * 10.80.33.4: statische ipv4 (Johann: vs@von-ems.de); Verwendung: VOIP
     
-### Reservierung für Linkstrecken - 10.80.33.128-10.80.33.254
+### Reservierung für Linkstrecken - 10.80.33.128 .. 10.80.33.254
 
 ### öffentliche fastd-Gateway-Schlüssel
 * GW01: 0ac59c349980993c99e74e1c5242c39cdd7282fbab0b9575b35762993df510f3
