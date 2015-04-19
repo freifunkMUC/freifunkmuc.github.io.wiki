@@ -1,4 +1,4 @@
-Gateways und Server im Münchener freifunk-Netz: GW01
+Gateways und Server im Münchener freifunk-Netz: GW01 (derzeit noch im alten BAT14-Netz)
 
 {| class="wikitable"
 | Betreiber
