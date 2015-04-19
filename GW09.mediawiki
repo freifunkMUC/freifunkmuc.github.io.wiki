@@ -1,0 +1,50 @@
+Gateways und Server im Münchener freifunk-Netz: GW09
+
+{| class="wikitable"
+| Betreiber
+| Verein "Freie Netze München e.V."
+|-
+| Kontakt
+| Ole Dreessen; ffmuc (at) dreessen.de
+|-
+| Servertyp
+| VM - Root Server "Adventskalender"
+|-
+| Hoster
+| Netcup
+|-
+| Server-IPs
+| ipv4: 46.38.240.90 ipv6: 2a03:4000:7:35::1
+|-
+| Standort
+| Nürnberg
+|-
+| Bandbreite
+| 100mbps
+|-
+| RAM
+| 1GB
+|-
+| Festplatte
+| 20GB 
+|-
+| Traffik-Limit
+| flat
+|-
+| Internet-Anbindung
+| VPN (Ipredator - Schweden), ipv4
+|-
+| sudo Accounts haben
+| fpletz, markus, ruebezahl, trino, spoonicorn
+|}
+
+
+Dienste: 
+# fastd
+#* Version: v17
+#* öffentlicher fastd-Schlüssel: 839e2e2c8c79b6dd14fb06b65d55d6b57ad506fb88abcc6491647bd666efc629
+#* fastd-Port: 10000
+
+# b.a.t.m.a.n.-Version: batctl 2014.4.0 [batman-adv: 2014.4.0]
+# dhcp IP-Range: 10.80.42.1 bis 10.80.43.254
+# Status: online
