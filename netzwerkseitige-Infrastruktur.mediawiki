@@ -8,14 +8,26 @@ derzeit offline
 ==[[GW03]]
 10.80.32.13 extern: 5.9.39.206 / (fpletz); eigene Hardware; Up-Link via AirVPN nach Deutschland
 ==[[GW04]]
-[[GW05]]
-[[GW06]]
-[[GW07]]
-[[GW08]]
-[[GW09]]
-[[GW10]]
-[[GW11]]
-[[GW12]]
-[[GW13]]
-[[GW14]]
-[[GW15]]
+derzeit offline
+==[[GW05]]
+10.80.32.15 extern: 5.45.111.192 / 2a03:4000:6:215b::1 (Ole); VM bei Netcup; Up-Link via Ipredator nach Schweden
+==[[GW06]]
+derzeit offline
+==[[GW07]]
+10.80.32.17 extern: 46.38.234.101 / 2a03:4000:2:2d::1 (Ole); VM bei Netcup; Up-Link via Mullvad nach Schweden
+==[[GW08]]
+10.80.32.18 extern: 46.38.240.165 / 2a03:4000:7:34::1 (Ole); VM bei Netcup; Up-Link via Mullvad nach Schweden
+==[[GW09]]
+10.80.32.19 extern: 46.38.240.90 / 2a03:4000:7:35::1 (Ole); VM bei Netcup; Up-Link via Ipredator nach Schweden
+==[[GW10]]
+derzeit offline
+==[[GW11]]
+derzeit offline
+==[[GW12]]
+derzeit offline
+==[[GW13]]
+derzeit offline
+==[[GW14]]
+derzeit offline
+==[[GW15]]
+derzeit offline
