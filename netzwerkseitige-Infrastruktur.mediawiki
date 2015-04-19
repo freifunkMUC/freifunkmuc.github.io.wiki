@@ -1,105 +1,18 @@
 = Gateways =
 == Uebersicht ==
 
-{| class="wikitable"
-! 
-! [[GW01]]
-! [[GW02]]
-! [[GW03]]
-! [[GW04]]
-! [[GW05]]
-! [[GW06]]
-! [[GW07]]
-! [[GW08]]
-! [[GW09]]
-! [[GW10]]
-! [[GW11]]
-! [[GW12]]
-! [[GW13]]
-! [[GW14]]
-! [[GW15]]
-
-|-
-| Betreiber
-| Ole
-| Frnk
-| w
-| mephisto 
-|-
-| IPv4
-| 37.120.168.150
-| 46.149.23.224
-| ?
-| 213.166.225.3
-|-
-| IPv6
-| 2a03:4000:6:501b::/64
-| nein
-| ?
-| 2a02:958:0:1::1:3
-|-
-| DHCP
-| ja
-| ja
-| nein
-| ja
-|-
-| DNS
-| ja
-| nein
-| nein
-| ja
-|-
-| VPN
-| ja, IPv4
-| ja, IPv4
-| nein
-| ja, IPv4 (IPv6 direkt)
-|-
-| IC-VPN
-| ja
-| nein
-| nein
-| ja
-|-
-| NTP
-| ja
-| nein
-| nein
-| nein
-|-
-| HTTP
-| ja
-| nein
-| nein
-| nein
-|}
-
-== Details ==
-
-## VPN GW03
-##*Betreiber: w
-##*Kontakt: 
-##*Servertyp: VPS
-##*Hoster: netcup
-##*Server-IPs: ipv4:  ipv6: 
-##*Standort: Nürnberg
-##*Bandbreite: 
-##*RAM: 
-##*Festplatte: 
-##*Traffik-Limit: flat
-##*fastd-Version: v14
-##*öffentlicher fastd-Schlüssel: 8366360978a5451a6d07bbbfb5b5a5ee761df46644ea394cb252770abb4398ab
-##*fastd-Port: 10000
-##*b.a.t.m.a.n.-Version: batman-adv: 2013.4.0
-##*Internetanbindung: 
-##*Dienste: 
-##*Status: Testbetrieb
-
-= Weitere Server =
-
-##Server SRV01
-###Dienste
-###* Mumble: ffm-intern: 10.80.0.15 oder fdef:ffc0:4fff::15 bzw. ffm-extern: 5.45.105.113 oder 2a03:4000:6:1121::1 Der Port ist immer 64738
-###* Keyformular (key.freifunk-muenchen.de)
-###* ffmap (map.freifunk-muenchen.de)
+[[GW01]]
+[[GW02]]
+[[GW03]]
+[[GW04]]
+[[GW05]]
+[[GW06]]
+[[GW07]]
+[[GW08]]
+[[GW09]]
+[[GW10]]
+[[GW11]]
+[[GW12]]
+[[GW13]]
+[[GW14]]
+[[GW15]]
