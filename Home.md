@@ -9,10 +9,10 @@
 ### Netzwerkseitige Infrastruktur
 * [[Übersicht der Gateways des Münchener Freifunks]]
 * [[IP-Ranges]]
-* [[mesh-VPN-Server]]
-* [[Gateway ins Internet]]
-* [[Schlüsselmanagement]]
 * [[Dienste]]
+
+### Veraltete Dokumentation - nur zu Archiv-Zwecken
+* [[Schlüsselmanagement]]
 * [[Testbetrieb (bitte alle mitmachen)|Testbetrieb]]
 
 ### Anleitungen und Howtos
