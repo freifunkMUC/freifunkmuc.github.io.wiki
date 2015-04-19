@@ -1,8 +1,8 @@
 = Gateways =
 == Uebersicht ==
 
-[[GW01]]
-[[GW02]]
+===[[GW01]]
+===[[GW02]]
 [[GW03]]
 [[GW04]]
 [[GW05]]
