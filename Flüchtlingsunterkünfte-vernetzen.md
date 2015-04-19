@@ -49,11 +49,4 @@ Siehe [[flucht-standorte]]
 
 
 ### 1.2 Übergeordnete Kontakte (Stadt, Land, Kirche, …)
-* http://www.refugio-muenchen.de/index.php (Jörg: bin gelegentlich im Eine-Welt-Haus und habe mitbekommen, dass die Gruppe Refugio e.V. unter den diesbezüglichen NGOs Respekt genießt - ich frage die mal an, ob es einen Ansprechpartner gibt. - Resultat: die Flüchtlingsunterkünfte werden von der Regierung von Oberbayern betrieben, Ansprechpartner unklar (regierung.oberbayern.bayern.de, tel (unsicher) 089/2176-3237). Bekomme noch Bescheid, ob jemand für Erstaufnahme und Gemeinschaftsunterkünfte in München bekannt ist. Einschätzung v Refugio: Regierung v Obb. hält freies WLAN f Luxusproblem... D.h. wir müssen denen klarmachen, dass es für die Flüchtlinge essentiell ist, ggf. politisch werden u Presse.
-* http://www.fluechtlingsrat-bayern.de/wir-ueber-uns.html: Hannes stellt Kontakt her (bis 2015-04-14)
-* http://fluechtlingshilfe-muenchen.de/: Hannes stellt Kontakt her (bis 2015-04-14)
-* Infotelefon für Bürgeranfragen zum Thema Flüchtlinge Tel.: 089 233-48899 E-Mail: info-fluechtlinge@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge.html)
-* Landeshauptstadt München - Sozialreferat - Bürgerschaftliches Engagement und Konfliktmanagement
-Franziskanerstraße 8 - 81669 München Tel.: 089 233-40634 oder 089 233-40238 E-Mail: eva.juesten@muenchen.de (von https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html)
-* Caritas: Hotline 0800 0005802 Evtl auch: fwz-ost@caritasmuenchen.de oder Tel.: 089 – 92 00 46 -30: Hannes (bis 2015-04-14)
-* [Schwabhausen Hilfskreis](http://www.gemeinde-schwabhausen.com/asylbewerbeer/): Dennis stellt ersten Kontakt her.
+Siehe [[flucht-organisationen]]
