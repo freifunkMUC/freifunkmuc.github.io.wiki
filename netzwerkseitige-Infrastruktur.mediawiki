@@ -1,9 +1,12 @@
 = Gateways =
 == Uebersicht ==
 
-==[[GW01]]
+==[[GW01]] 
+10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole) ** derzeit noch im BAT14-Netz **
 ==[[GW02]]
+derzeit offline
 ==[[GW03]]
+10.80.32.13 extern: 5.9.39.206 / (fpletz); eigene Hardware; Up-Link via AirVPN nach Deutschland
 ==[[GW04]]
 [[GW05]]
 [[GW06]]
