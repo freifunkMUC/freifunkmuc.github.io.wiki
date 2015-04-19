@@ -42,7 +42,7 @@ Gateways und Server im Münchener freifunk-Netz: GW05
 Dienste: 
 # fastd
 #* Version: v17
-#* öffentlicher fastd-Schlüssel: 0ac59c349980993c99e74e1c5242c39cdd7282fbab0b9575b35762993df510f3
+#* öffentlicher fastd-Schlüssel: 2242fe7fff1def15233a364487545e57c3c69e1b624d97bd5d72359b9851cb6e
 #* fastd-Port: 10000
 
 # b.a.t.m.a.n.-Version: batctl 2014.4.0 [batman-adv: 2014.4.0]
