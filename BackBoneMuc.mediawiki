@@ -111,6 +111,8 @@ Für das Backbone steht der IP-Range 10.80.23.0/24 zur Verfügung
 | andz 
 |}
 
-== Gute Standorte ==
+== Mögliche Standorte ==
+Hier eine Sammlung hoher/hochgelegener Gebäude in und um München, die sich gut eignen würden, um große Linkstrecken zu ermöglichen.
 
 * [http://dachauerwasserturm.de/ Wasserturm Dachau]
+* Hochhäuser in der Studentenstadt
