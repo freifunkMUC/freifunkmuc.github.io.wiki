@@ -2,8 +2,8 @@
 
 # Inhalt
 ## Organisatorisches
-[[Flüchtlingsunterkünfte vernetzen]]
-[[LiquidFeedback]]
+* [[Flüchtlingsunterkünfte vernetzen]]
+* [[LiquidFeedback]]
 
 ## Technik
 ### [[Firmware für den Münchener-freifunk-Router]]
