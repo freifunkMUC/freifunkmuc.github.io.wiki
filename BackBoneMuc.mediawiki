@@ -110,3 +110,7 @@ Für das Backbone steht der IP-Range 10.80.23.0/24 zur Verfügung
 | tbd 
 | andz 
 |}
+
+== Gute Standorte ==
+
+* [http://dachauerwasserturm.de/ Wasserturm Dachau]
