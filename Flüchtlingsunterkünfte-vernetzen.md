@@ -32,6 +32,7 @@ Nach dem Vorbild von http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-g
   + Jonas : würde einen Router spendieren bis ca. 50 € (m2 loco) oder den entsprechenden Betrag in einen Topf werfen falls was dickeres angeschafft werden soll. Ansonsten würde ich den auch flashen und aufbauen sobald eine Location bekannt ist. Ich könnte dann auch Tech-Support machen wenn der Router nicht geht o.ä. .
   + Hannes : NGO-/Betreiber-/Behördenkontakt. Allgemeine Orga.
   + Gerald : Ähnlich wie Jonas. Ich sponsere gerne Router, wenn sie auch eingesetzt werden. :) Kann diese flashen, aufbauen, supporten. Ich kann Leute ansprechen und auch bei der Orga helfen. 
+
 + b0: kann HW beschaffen, flashen und sponsern
 
 ### 1. Standorte und Kontakte
