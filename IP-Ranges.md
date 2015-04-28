@@ -1,7 +1,23 @@
 # IP-Adress-Ranges im Münchener Freifunk-Netz
 
-gesamtes Netz:
-IPv4: 10.80.0.0/16
+**gesamtes Netz:**
+ * IPv4: 10.80.0.0/16
+ * IPv6: fdef:ffc0:4fff::/48
+
+# IPv6
+
+Derzeit wird fdef:ffc0:4fff:0:/64 announced.
+
+## Services
+
+ * fdef:ffc0:4fff::130 / firmware.ffmuc.net (fpletz)
+   * HTTP: Firmware Autoupdate
+ * fdef:ffc0:4fff::131 / 0.ntp.ffmuc.net (fpletz)
+   * NTP Server
+ * fdef:ffc0:4fff::b455 / stream.ffmuc.fnordicwalking.de (fpletz)
+   * HTTP: Icecast Streaming Server
+
+# IPv4
 
 ## Partitionen im FFMUC-Netz
 Bei einem /19er Subnetting ergeben sich folgende Netze aus unserem 10.80.0.0/16:    
@@ -90,24 +106,3 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * GW13: 
 * GW14: 
 * GW15: 
-
-# LEGACY
-
-## IPv4-Ranges und -Adressen
-### 10.80.0.1 bis 10.80.0.126 (10.80.0.0/25): Gateways
-* 10.80.0.11: [[GW01]]
-* 10.80.0.12: [[GW02]]
-* 10.80.0.13: [[GW03]]
-* 10.80.0.14: [[GW04]]
-
-### 10.80.0.129 bis 10.80.0.253 (10.80.0.128/25): Server
-* 10.80.0.129: [[SRV01]]
-* 10.80.0.130: [[fpletz-srv]]
-
-### 10.80.23.0/24: Linkstrecken
-
-## DHCP-Adress-Ranges
-* 10.80.50.1 bis 10.80.50.254: DHCP-Range für GW01
-* 10.80.51.1 bis 10.80.51.254: DHCP-Range für GW02
-* 10.80.52.1 bis 10.80.52.254: DHCP-Range für GW03
-* 10.80.53.1 bis 10.80.53.254: DHCP-Range für GW04
