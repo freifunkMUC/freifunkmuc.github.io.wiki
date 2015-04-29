@@ -1,5 +1,3 @@
-# IP-Adress-Ranges im Münchener Freifunk-Netz
-
 **gesamtes Netz:**
  * IPv4: 10.80.0.0/16
  * IPv6: fdef:ffc0:4fff::/48
