@@ -16,6 +16,9 @@ Derzeit wird fdef:ffc0:4fff:0:/64 announced.
    * HTTP: Icecast Streaming Server
  * fdef:ffc0:4fff:0:6814:f88e:1200:f2e1 / mumble.ffmuc.net (ole)
    * Mumble-Server
+ * http://[fdef:ffc0:4fff:0:6814:f88e:1200:f2e1]:9001 / pad.ffmuc.net (ole)
+   * etherpad-lite
+
 
 # IPv4
 
