@@ -18,6 +18,7 @@ Derzeit wird fdef:ffc0:4fff:0:/64 announced.
    * Mumble-Server
  * http://[fdef:ffc0:4fff:0:6814:f88e:1200:f2e1]:9001 / pad.ffmuc.net (ole)
    * etherpad-lite
+ * fdef:ffc0:4fff::1234 Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
 
 
 # IPv4
@@ -89,6 +90,7 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.33.3: openvpn server für Freifunk-Clients
 * 10.80.33.4: statische ipv4 (Johann: vs@von-ems.de); Verwendung: VOIP
 * 10.80.33.5: Virtualisierer [[lianic-srv]]
+* 10.80.33.10: Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
 
     
 ### Reservierung für Linkstrecken - 10.80.33.128 .. 10.80.33.254
