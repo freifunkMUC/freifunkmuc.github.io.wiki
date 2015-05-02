@@ -44,3 +44,6 @@ Siehe [[flucht-organisationen]]
 
 ### 3 Finanzierung
 ?? kümmert sich hauptsächlich.
+
+### 4 Info-Material für Kontakte
+
