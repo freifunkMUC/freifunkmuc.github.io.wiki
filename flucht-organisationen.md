@@ -7,6 +7,7 @@
   * Sozialreferat - [Bürgerschaftliches Engagement und Konfliktmanagement](https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html). Tel.: 089 233-40634 oder 089 233-40238 E-Mail: eva.juesten@muenchen.de
   * [Infotelefon für Bürgeranfragen zum Thema Flüchtlinge](https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge.html) Tel.: 089 233-48899 E-Mail: info-fluechtlinge@muenchen.de 
   * Sozialreferat - [Amt für Wohnung und Migration](https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Wohnungsamt.html). Anlaufstelle für Flüchtlingsunterkünfte. Hier wollen wir wohl anfangen.
+  * Mitarbeiter Stadt München in der Bayern Kaserne: Herr Rank
   * Hannes nimmt Kontakt auf.
 + **Gemeinde Ismaning:** Vom Bürgermeister und Gemeinderat wohl sehr engagiert. Viele Ehrenamtliche schon unterwegs. http://rathaus.ismaning.de/user/eesy.de/ismaning.de/rathaus/dwn/Flyer-Asyl.pdf
   * Ist evtl eine Stelle wo wir Anfangen können und schon offene Türen finden.
