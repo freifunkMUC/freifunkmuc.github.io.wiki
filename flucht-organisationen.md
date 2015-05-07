@@ -34,3 +34,7 @@ Caritas (kath.), Innere Mission(evang.) und Arbeiterwohlfahrt teilen sich die so
   * Hannes: Habe mit den Leuten dort geredet. Sind uns gegenüber sehr positiv eingestellt aber mit ihren aktuellen Projekten ausgelastet.
 + **Verein Lichterkette:** Alter, etablierter Verein. Betreiben Infostand für Flüchtlinge in der Bayernkaserne. Wäre  ein guter Start dort einen Zugang einzurichten und würde viele helfen. Vmtl aber von der Infrastruktur her schwierig. 
   * ** stellt Kontakt her 
+## Betreiberfirmen
++ [Jonas Betterplace](http://www.jonasbetterplace.com/) - Teile der Bayernkaserne, ein temporärer Standort an der Messe Riem
++ [Fair Price Hostels](http://www.wohnheime-muenchen.de/) - McGraw-Kaserne - [Info-Link](http://www.erzbistum-muenchen.de/Pfarrei/Page039454.aspx)
++ [ORS](http://www.ors.ch/de-CH/Home) - Funkkaserne - [Artikel in der SZ](http://www.sueddeutsche.de/muenchen/uebergriffe-in-unterkunft-betreuerin-soll-fluechtlinge-schikaniert-haben-1.2418049)
