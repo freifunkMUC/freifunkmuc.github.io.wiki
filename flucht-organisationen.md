@@ -32,7 +32,7 @@ Caritas (kath.), Innere Mission(evang.) und Arbeiterwohlfahrt teilen sich die so
   * Hannes: Kontaktiert, Di. 14.4.2015, warte auf Rückruf von richtigem Ansprechpartner. Sind wohl mit dem Tagesgeschäft schon gut ausgelastet, werde weiter Kontakt versuchen.
 + **[Flüchtlingshilfe München](http://fluechtlingshilfe-muenchen.de/):**
   * Hannes: Habe mit den Leuten dort geredet. Sind uns gegenüber sehr positiv eingestellt aber mit ihren aktuellen Projekten ausgelastet.
-+ **Verein Lichterkette:** Alter, etablierter Verein. Betreiben Infostand für Flüchtlinge in der Bayernkaserne. Wäre  ein guter Start dort einen Zugang einzurichten und würde viele helfen. Vmtl aber von der Infrastruktur her schwierig. 
++ **[Verein Lichterkette](http://www.lichterkette.de):** Alter, etablierter Verein. Betreiben Infostand für Flüchtlinge in der Bayernkaserne. Wäre  ein guter Start dort einen Zugang einzurichten und würde viele helfen. Vmtl aber von der Infrastruktur her schwierig. 
   * ** stellt Kontakt her 
 
 ## Betreiberfirmen
