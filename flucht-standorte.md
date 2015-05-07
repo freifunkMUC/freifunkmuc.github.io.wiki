@@ -48,3 +48,4 @@
 |[Fürstenrieder Straße, Gelände der ehemaligen Landestuabstummenanstalt](http://map.freifunk-muenchen.de/geomap.html?lat=48.136174&lon=11.503271)|Unterkunft via Krisenstab|300 Personen| erstes Halbjahr 2015||||
 |[Staatliches Grundstück an der Emma-Ihrer-Straße](http://map.freifunk-muenchen.de/geomap.html?lat=48.16123&lon=11.54901)|Unterkunft via Krisenstab| 180 Personen| 1. Halbjahr 2015||||
 |[Staatliches Grundstück der Autobahnmeisterei südlich der Riemer Straße](http://map.freifunk-muenchen.de/geomap.html?lat=48.140486&lon=11.678671)|Unterkunft via Krisenstab|200 Personen| ab dem 1. Halbjahr 2015||||
+|[Franz-Mader-Straße](http://map.freifunk-muenchen.de/geomap.html?lat=48.1695821&lon=11.5033183)|Unterkunft durch IMM betreut|95 Personen|im Bestand||||
