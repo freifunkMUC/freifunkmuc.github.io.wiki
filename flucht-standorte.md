@@ -16,15 +16,15 @@
 |[Kisterhofstraße 92](http://map.freifunk-muenchen.de/geomap.html?lat=48.095191&lon=11.52177)|Wohnungslosen-Unterbringung 2014/2015| 90 Personen| 2015||||
 |[Wasserburger Landstraße 133](http://map.freifunk-muenchen.de/geomap.html?lat=48.118512&lon=11.687779)|Wohnungslosen-Unterbringung 2014/2015| 150 Personen| 2015||||
 |[Karlsfelder Straße 8](http://map.freifunk-muenchen.de/geomap.html?lat=48.218214&lon=11.526365)|Wohnungslosen-Unterbringung 2014/2015| 110 Personen| 2015||||
-|[Neumarkter Straße 43](http://map.freifunk-muenchen.de/geomap.html?lat=48.132909&lon=11.622217)|Flüchtlings-Unterbringung 2014/2015| 250 Personen| Dezember 2014||||
+|[Neumarkter Straße 43](http://map.freifunk-muenchen.de/geomap.html?lat=48.132909&lon=11.622217)|Flüchtlings-Unterbringung 2014/2015, durch IMM betreut| 250 Personen| Dezember 2014||||
 |[Truderinger Straße 4](http://map.freifunk-muenchen.de/geomap.html?lat=48.136463&lon=11.621379)|Flüchtlings-Unterbringung 2014/2015| 250 Personen| Dezember 2014||||
 |[Funkkaserne Flst. 880/10](http://map.freifunk-muenchen.de/geomap.html?lat=48.18678&lon=11.60194)|Flüchtlings-Unterbringung 2014/2015| 350 Personen| ab sofort||||
 |[Mc Graw Kaserne](http://map.freifunk-muenchen.de/geomap.html?lat=48.101653&lon=11.582989)|Flüchtlings-Unterbringung 2014/2015| 300 Personen| ab November 2014||||
 |[Nailastraße Flst. 577](http://map.freifunk-muenchen.de/geomap.html?lat=48.089152&lon=11.631343)|Flüchtlings-Unterbringung 2014/2015| 275 Personen| 2015||||
 |[Im Gefilde, Flst. 2040/27](http://map.freifunk-muenchen.de/geomap.html?lat=48.090354&lon=11.660632)|Flüchtlings-Unterbringung 2014/2015| 160 Personen| 2015||||
-|[Landsberger Straße 412](http://map.freifunk-muenchen.de/geomap.html?lat=48.145527&lon=11.480236)|Flüchtlings-Unterbringung 2014/2015| 150 Personen| 2015||||
+|[Landsberger Straße 412](http://map.freifunk-muenchen.de/geomap.html?lat=48.145527&lon=11.480236)|Flüchtlings-Unterbringung 2014/2015, durch IMM betreut| 150 Personen| 2015||||
 |[Lotte-Branz-Straße 2](http://map.freifunk-muenchen.de/geomap.html?lat=48.191435&lon=11.591448)|Flüchtlings-Unterbringung 2014/2015| 300 Personen| 2015||||
-|[Schleißheimer Straße 438](http://map.freifunk-muenchen.de/geomap.html?lat=48.202191&lon=11.564377)|Flüchtlings-Unterbringung 2014/2015| 160 Personen| 2015||||
+|[Schleißheimer Straße 438](http://map.freifunk-muenchen.de/geomap.html?lat=48.202191&lon=11.564377)|Flüchtlings-Unterbringung 2014/2015, durch IMM betreut| 160 Personen| 2015||||
 |[Stolzhofstraße noch ohne Hs.Nr., Flst. 192/0](http://map.freifunk-muenchen.de/geomap.html?lat=48.120101&lon=11.683866)|Flüchtlings-Unterbringung 2014/2015| 160 Personen| 2015||||
 |[Woferlstraße 5, Flst. 1163/4/9](http://map.freifunk-muenchen.de/geomap.html?lat=48.110129&lon=11.61559)|Flüchtlings-Unterbringung 2014/2015| 250 Personen| 2015||||
 |[Dreilingsweg 14](http://map.freifunk-muenchen.de/geomap.html?lat=48.164293&lon=11.434574)|Flüchtlings-Unterbringung 2014/2015| 160 Personen| 2015||||
