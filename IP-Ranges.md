@@ -1,24 +1,24 @@
 **gesamtes Netz:**
- * IPv4: 10.80.0.0/16
- * IPv6: fdef:ffc0:4fff::/48
+ * IPv4: `10.80.0.0/16`
+ * IPv6: `fdef:ffc0:4fff::/48`
 
 # IPv6
 
-Derzeit wird fdef:ffc0:4fff:0:/64 announced.
+Derzeit wird `fdef:ffc0:4fff:0:/64` announciert.
 
 ## Services
 
- * fdef:ffc0:4fff::130 / firmware.ffmuc.net (fpletz)
+ * `fdef:ffc0:4fff::130` / firmware.ffmuc.net (fpletz)
    * HTTP: Firmware Autoupdate
- * fdef:ffc0:4fff::131 / 0.ntp.ffmuc.net (fpletz)
+ * `fdef:ffc0:4fff::131` / 0.ntp.ffmuc.net (fpletz)
    * NTP Server
- * fdef:ffc0:4fff::b455 / stream.ffmuc.fnordicwalking.de (fpletz)
-   * HTTP: Icecast Streaming Server
- * fdef:ffc0:4fff:0:6814:f88e:1200:f2e1 / mumble.ffmuc.net (ole)
+ * `fdef:ffc0:4fff::b455` / stream.ffmuc.fnordicwalking.de (fpletz)
+   * [HTTP](http://[fdef:ffc0:4fff::b455]/): Icecast Streaming Server
+ * `fdef:ffc0:4fff:0:6814:f88e:1200:f2e1` / mumble.ffmuc.net (ole)
    * Mumble-Server
- * http://[fdef:ffc0:4fff:0:6814:f88e:1200:f2e1]:9001 / pad.ffmuc.net (ole)
+ * `http://[fdef:ffc0:4fff:0:6814:f88e:1200:f2e1]:9001` / pad.ffmuc.net (ole)
    * etherpad-lite
- * fdef:ffc0:4fff::1234 Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
+ * `fdef:ffc0:4fff::1234` Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
 
 
 # IPv4
