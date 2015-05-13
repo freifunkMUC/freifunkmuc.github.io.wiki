@@ -70,7 +70,7 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.34.0 bis 10.80.35.255: DHCP-Range für GW01
 * 10.80.36.0 bis 10.80.37.255: DHCP-Range für GW02
 * 10.80.38.0 bis 10.80.39.255: DHCP-Range für GW03
-* 10.80.40.0 bis 10.80.41.255: DHCP-Range für GW04
+* 10.80.40.0 bis 10.80.41.255: DHCP-Range für **GW03** (eigentlich GW04)
 * 10.80.42.0 bis 10.80.43.255: DHCP-Range für GW05
 * 10.80.44.0 bis 10.80.45.255: DHCP-Range für GW06
 * 10.80.46.0 bis 10.80.47.255: DHCP-Range für GW07
