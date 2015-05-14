@@ -11,7 +11,7 @@ _work in progress_
 * Screenshot des aktuellen Meshviewer-Bildes (Knoten-, Clientanzahl, Lage, ...)
 * [[Lieber FÜR Menschen als GEGEN irgendwas!|http://freifunk.net/blog/2015/01/lieber-fuer-menschen-als-gegen-irgendwas/]]
 * [[Service-Broschüre "WLAN für alle – Freie Funknetze in der Praxis" (2. Auflage)|http://www.mabb.de/files/content/document/Publikationen/Freifunk-Broschuere/freifunk_publikation_webversion_2.Auflage.pdf.pdf]]
-
+* [[Beispiel Witten|https://medium.com/@habbel/jenseits-von-pegida-6253a06c8591]
 
 Fertige Infomail mit allen oben genannten Informationen als Vorlage:
 
