@@ -90,7 +90,9 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * 10.80.33.3: openvpn server für Freifunk-Clients
 * 10.80.33.4: statische ipv4 (Johann: vs@von-ems.de); Verwendung: VOIP
 * 10.80.33.5: Virtualisierer [[lianic-srv]]
+* 10.80.33.6: PirateBox (hexadezimalion)
 * 10.80.33.10: Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
+
 
     
 ### Reservierung für Linkstrecken - 10.80.33.128 .. 10.80.33.254
