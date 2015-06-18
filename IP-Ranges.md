@@ -50,21 +50,21 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 
 ### IP-Adressen der Gateways
 **Gateways**
-* GW01: 10.80.32.11 extern: 37.120.168.150 / 2a03:4000:6:501b::1 (Ole) ** derzeit noch im BAT14-Netz ** 
-* GW02: 10.80.32.12 extern: 213.166.225.5 / 2a02:958:0:1::1:5 (mephisto)
-* GW03: 10.80.32.13 extern: (fpletz)
+* GW01: 10.80.32.11
+* GW02: 10.80.32.12
+* GW03: 10.80.32.13 extern: 5.9.39.206 (fpletz)
 * GW04: 10.80.32.14
-* GW05: 10.80.32.15 extern: 5.45.111.192 / 2a03:4000:6:215b::1 (ole)
+* GW05: 10.80.32.15 ~~extern: 5.45.111.192 / 2a03:4000:6:215b::1 (ole)~~
 * GW06: 10.80.32.16 
-* GW07: 10.80.32.17 extern: 46.38.234.101 / 2a03:4000:2:2d::1 (Ole)
-* GW08: 10.80.32.18 extern: 46.38.240.165 / 2a03:4000:7:34::1 (Ole)
-* GW09: 10.80.32.19 extern: 46.38.240.90 / 2a03:4000:7:35::1 (Ole)
-* GW10: 10.80.32.20 extern: 37.120.177.171 / 2a03:4000:6:804b::1 (Ole --- test, nicht produktiv derzeit)
+* GW07: 10.80.32.17 ~~extern: 46.38.234.101 / 2a03:4000:2:2d::1 (Ole)~~
+* GW08: 10.80.32.18 ~~extern: 46.38.240.165 / 2a03:4000:7:34::1 (Ole)~~
+* GW09: 10.80.32.19 ~~extern: 46.38.240.90 / 2a03:4000:7:35::1 (Ole)~~
+* GW10: 10.80.32.20
 * GW11: 10.80.32.21
 * GW12: 10.80.32.22
 * GW13: 10.80.32.23 
 * GW14: 10.80.32.24 
-* GW15: 10.80.32.25 extern: 37.120.170.120 (lhampe)
+* GW15: 10.80.32.25 ~~extern: 37.120.170.120 (lhampe)~~
 
 **DHCP-Ranges**
 * 10.80.34.0 bis 10.80.35.255: DHCP-Range für **GW03** (eigentlich GW01)
