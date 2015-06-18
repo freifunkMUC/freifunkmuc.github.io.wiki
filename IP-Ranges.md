@@ -67,8 +67,8 @@ Diese Partition ist legacy, wird nicht mehr gewartet und demnächst abgeschaltet
 * GW15: 10.80.32.25 extern: 37.120.170.120 (lhampe)
 
 **DHCP-Ranges**
-* 10.80.34.0 bis 10.80.35.255: DHCP-Range für GW01
-* 10.80.36.0 bis 10.80.37.255: DHCP-Range für GW02
+* 10.80.34.0 bis 10.80.35.255: DHCP-Range für **GW03** (eigentlich GW01)
+* 10.80.36.0 bis 10.80.37.255: DHCP-Range für **GW03** (eigentlich GW02)
 * 10.80.38.0 bis 10.80.39.255: DHCP-Range für GW03
 * 10.80.40.0 bis 10.80.41.255: DHCP-Range für **GW03** (eigentlich GW04)
 * 10.80.42.0 bis 10.80.43.255: DHCP-Range für GW05
