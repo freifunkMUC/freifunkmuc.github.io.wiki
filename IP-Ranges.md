@@ -19,6 +19,7 @@ Derzeit wird `fdef:ffc0:4fff:0:/64` announciert.
  * `http://[fdef:ffc0:4fff:0:6814:f88e:1200:f2e1]:9001` / pad.ffmuc.net (ole)
    * etherpad-lite
  * `fdef:ffc0:4fff::1234` Test für OwnCloud und Voip (rtausend: mail@robert-tausend.de)
+ * `<sip:10.80.32.137>` Offener SIP-Proxy (VoIP) innerhalb von 10.0.0.0/8
 
 
 # IPv4
