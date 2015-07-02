@@ -12,7 +12,7 @@ Derzeit wird `fdef:ffc0:4fff:0:/64` announciert.
    * HTTP: Firmware Autoupdate
  * `fdef:ffc0:4fff::131` / 0.ntp.ffmuc.net (fpletz)
    * NTP Server
- * `fdef:ffc0:4fff::b455` / stream.ffmuc.fnordicwalking.de (fpletz)
+ * `fdef:ffc0:4fff::b455` / digitalfunk.bpletza.de (fpletz)
    * [HTTP](http://[fdef:ffc0:4fff::b455]/): Icecast Streaming Server
  * `fdef:ffc0:4fff:0:6814:f88e:1200:f2e1` / mumble.ffmuc.net (ole)
    * Mumble-Server
