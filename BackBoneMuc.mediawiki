@@ -97,17 +97,17 @@ Für das Backbone steht der IP-Range 10.80.23.0/24 zur Verfügung
 | bbmuc.andznet.muccc 
 | NanoBeam M5 
 | int. 16dBi MiMo 
-| 10.80.23.10 
+| 10.80.33.129 
 | 41:18:D6:62:93:C2 
 | 
 | bbmuc.muccc.andznet 
 | NanoBeam M5 
 | int. 16dBi MiMo 
-| 10.80.23.11 
+| 10.80.33.130 
 | 41:18:D6:62:92:DD 
 | 
-| 1.62 km 
-| tbd 
+| 1.2 km 
+| 120 (5600 Mhz) 
 | andz 
 |}
 
