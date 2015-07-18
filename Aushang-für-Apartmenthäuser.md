@@ -12,7 +12,7 @@ Falls Sie einmal Probleme haben sollten, über den Freifunk-Zugang ins Internet 
 
 **muenchen@freifunk.net** 
 
-Hier erhalten Sie dann Hilfe, aber bitte denken Sie daran: Freifunk ist ein Netz, das von Freiwilligen betrieben wird und keinen offiziellen Support bietet. Dennoch wird alles getan, damit der Zugang funktioniert. Wichtig ist jedoch, dass sich alle Beteiligten an einige Regeln halten. Lesen Sie sich die Nutzungsbedingungen hier im Anhang durch und halten Sie sich bitte daran.
+Hier erhalten Sie dann Hilfe, aber bitte denken Sie daran: Freifunk ist ein Netz, das von Freiwilligen betrieben wird und keinen offiziellen Support bietet. Dennoch wird alles getan, damit der Zugang funktioniert. Wichtig ist jedoch, dass sich alle Beteiligten an einige Regeln halten. Lesen Sie sich die [Nutzungsbedingungen](http://freifunk-muenchen.de/nutzungsbedingungen/) hier im Anhang durch und halten Sie sich bitte daran.
 
 Weitere Informationen zu Freifunk München finden Sie unter 
 
