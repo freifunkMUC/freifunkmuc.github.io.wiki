@@ -9,9 +9,7 @@
 |--------|---------|---------------|---|---|---||
 [Thalkirchner Straße 9](http://map.freifunk-muenchen.de/geomap.html?lat=48.131493&lon=11.566716)|Wohnungslosen-Unterbringung 2014/2015| 240 Personen| sofort|gut genutzter FF Knoten direkt gegenüber; FF im Aufbau direkt in der Unterkunft mit Link zu Palau|||
 |[Am Neubruch 33](map.freifunk-muenchen.de/geomap.html?lat=48.17238695092308&lon=11.503114700317383)|Flüchtlings-Unterbringung 2015..| ?? Personen| sofort|Kontakt über Pfarrerin Dagmar Knecht - Magdalenenkirche|||
-
 |[Skagerrakstraße 7](http://map.freifunk-muenchen.de/geomap.html?lat=48.191461&lon=11.491625)|Wohnungslosen-Unterbringung 2014/2015| 64 Personen| sofort|Kontakt über Pfarrerin Dagmar Knecht - Magdalenenkirche|||
-
 |[Am Neubruch 33](http://map.freifunk-muenchen.de/geomap.html?lat=48.191461&lon=11.491625)|Flüchtlings-Unterbringung 2015..| ?? Personen| sofort|Kontakt über Pfarrerin Dagmar Knecht - Magdalenenkirche|||
 |[Wilhelmine-Reichard-Straße 20](http://map.freifunk-muenchen.de/geomap.html?lat=48.191654&lon=11.542049)|Wohnungslosen-Unterbringung 2014/2015| 170 Personen| sofort||||
 |[Joseph-Wild-Straße 2](http://map.freifunk-muenchen.de/geomap.html?lat=48.1348&lon=11.6838)|Wohnungslosen-Unterbringung 2014/2015| 242 Personen| Dezember 2014||||
