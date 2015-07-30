@@ -7,8 +7,8 @@
 ## Vom BR zum editieren
 |Adresse (ffmap-link) |Typ |Personen |Nutzungsbeginn |Kommentar |b |
 |--------|---------|---------------|---|---|---||
-[Thalkirchner Straße 9](http://map.freifunk-muenchen.de/geomap.html?lat=48.131493&lon=11.566716)|Wohnungslosen-Unterbringung 2014/2015| 240 Personen| sofort|gut genutzter FF Knoten direkt gegenüber|||
-|[Am Neubruch 33](http://map.freifunk-muenchen.de/geomap.html?lat=48.191461&lon=11.491625)|Wohnungslosen-Unterbringung 2014/2015| 64 Personen| sofort|blah|||
+[Thalkirchner Straße 9](http://map.freifunk-muenchen.de/geomap.html?lat=48.131493&lon=11.566716)|Wohnungslosen-Unterbringung 2014/2015| 240 Personen| sofort|gut genutzter FF Knoten direkt gegenüber; FF im Aufbau direkt in der Unterkunft mit Link zu Palau|||
+|[Am Neubruch 33](http://map.freifunk-muenchen.de/geomap.html?lat=48.191461&lon=11.491625)|Wohnungslosen-Unterbringung 2014/2015| 64 Personen| sofort|Kontakt über Pfarrerin Dagmar Knecht - Magdalenenkirche|||
 |[Wilhelmine-Reichard-Straße 20](http://map.freifunk-muenchen.de/geomap.html?lat=48.191654&lon=11.542049)|Wohnungslosen-Unterbringung 2014/2015| 170 Personen| sofort||||
 |[Joseph-Wild-Straße 2](http://map.freifunk-muenchen.de/geomap.html?lat=48.1348&lon=11.6838)|Wohnungslosen-Unterbringung 2014/2015| 242 Personen| Dezember 2014||||
 |[Schöllstraße 2, Neubau](http://map.freifunk-muenchen.de/geomap.html?lat=48.197677&lon=11.461244)|Wohnungslosen-Unterbringung 2014/2015| 100 Personen| 2015||||
