@@ -4,6 +4,10 @@
 * Karte von Unterkünften in München: http://www.br.de/nachrichten/fluechtlingsunterkuenfte-muenchen-100.html
 * https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Fluechtlinge/Unterkuenfte.html
 
+## Kontaktierte Asylhelferkreise (http://asylhelfer.bayern/)
+* Gröbenzell
+* Olching
+
 ## Vom BR zum editieren
 |Adresse (ffmap-link) |Typ |Personen |Nutzungsbeginn |Kommentar |b |
 |--------|---------|---------------|---|---|---||
