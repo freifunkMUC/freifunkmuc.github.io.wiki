@@ -7,6 +7,7 @@
 ## Kontaktierte Asylhelferkreise (http://asylhelfer.bayern/)
 * Gröbenzell
 * Olching
+* [Feldkirchen](http://www.asylhelferkreis-feldkirchen.de/)
 
 ## Vom BR zum editieren
 |Adresse (ffmap-link) |Typ |Personen |Nutzungsbeginn |Kommentar |b |
