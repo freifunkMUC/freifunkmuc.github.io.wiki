@@ -1,5 +1,8 @@
 # Wiki der freifunk-Community München
 
+# ACHTUNG
+# Dieses Wiki ist obsolet. Bitte die Inhalte ggf. auf das neue Wiki https://ffmuc.net/wiki/ uebertragen, vielen Dank!
+
 # Inhalt
 ## Organisatorisches
 * [[Flüchtlingsunterkünfte vernetzen]]
