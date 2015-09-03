@@ -1,3 +1,6 @@
+Inhalte sind übertragen https://ffmuc.net/wiki/p/Regierungs_und_nicht-Regierungsorganisationen_f%C3%BCr_Fl%C3%BCchtlinge#Gemeinde_Ismaning 
+
+
 # Regierungs und nicht-Regierungsorganisationen für Flüchtlinge in München
 ## Regierungsstellen
 + **Regierung von Oberbayern:** Nach übereinstimmender Aussage wohl nicht besonders engagiert die Lage der Flüchtlinge über das gesetzliche Mindestmaß hinaus zu verbessern. Auf lange Sicht müssen wir hier aber überzeugen und aktiv sein.
