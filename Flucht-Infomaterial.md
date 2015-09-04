@@ -1,3 +1,5 @@
+verschoben: https://ffmuc.net/wiki/p/Freifunk_f%C3%BCr_Asylbewerberunterk%C3%BCnfte#Howto
+
 # Infomaterial für Kontakte 
 
 _work in progress_
